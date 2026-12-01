@@ -1,0 +1,14 @@
+BUG-022 — mobile logout reachability (1 Dec 2026, Playwright 1.65.1, signed-in synthetic test account)
+Devices: Pixel 7 and iPhone 14 emulation (touch enabled). Method: real touchscreen taps; DOM searched for any leaf element
+whose text is exactly "Log out"/"Sign out" (visible or hidden), after scrolling each page to the bottom.
+
+                                   Pixel 7            iPhone 14
+1. Touch-tap on name chip         menu not opened     menu not opened     (aria-expanded stays "false")
+2. /?section=discover             0 in DOM            0 in DOM
+   /?section=connect-platform     0 in DOM            0 in DOM            (mobile "Settings")
+   /?section=application-profile  0 in DOM            0 in DOM            (mobile "Account"/"Profile")
+     └ Password & Security tab    0 in DOM            0 in DOM
+   /?section=help                 0 in DOM            0 in DOM
+
+Control (desktop 1440×900): the same chip opens on hover and on keyboard Enter (aria-expanded="true"),
+and "Log out" calls POST /api/auth/logout successfully.

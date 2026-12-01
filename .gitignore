@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Secrets — never commit test account credentials or saved login sessions
+.env
+.env.*
+!.env.example
+.auth/
+**/storageState*.json
+
+# Playwright output (regenerated on every run)
+automation/test-results/
+automation/playwright-report/
+automation/reports/html/
+automation/blob-report/
+
+# Logs and OS / editor files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Archives
+*.zip

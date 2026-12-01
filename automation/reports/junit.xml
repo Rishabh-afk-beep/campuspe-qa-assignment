@@ -1,0 +1,925 @@
+<testsuites id="" name="" tests="141" failures="0" skipped="3" errors="1" time="607.332902">
+<testsuite name="01-smoke.spec.ts" timestamp="2026-12-01T12:57:41.015Z" hostname="chromium" tests="6" failures="0" skipped="0" time="10.265" errors="0">
+<testcase name="TC-SMK-01 / loads with HTTP 200, title and content @cross" classname="01-smoke.spec.ts" time="2.511">
+<properties>
+<property name="perf" value="{&quot;ttfb&quot;:187,&quot;domContentLoaded&quot;:596,&quot;load&quot;:597}">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-SMK-02 /jobs loads with HTTP 200, title and content @cross" classname="01-smoke.spec.ts" time="3.285">
+<properties>
+<property name="perf" value="{&quot;ttfb&quot;:210,&quot;domContentLoaded&quot;:1253,&quot;load&quot;:1254}">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-SMK-03 /explore loads with HTTP 200, title and content @cross" classname="01-smoke.spec.ts" time="1.019">
+<properties>
+<property name="perf" value="{&quot;ttfb&quot;:137,&quot;domContentLoaded&quot;:152,&quot;load&quot;:153}">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-SMK-04 /explore/internships loads with HTTP 200, title and content @cross" classname="01-smoke.spec.ts" time="1.025">
+<properties>
+<property name="perf" value="{&quot;ttfb&quot;:153,&quot;domContentLoaded&quot;:170,&quot;load&quot;:171}">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-SMK-05 /explore/full-time-jobs loads with HTTP 200, title and content @cross" classname="01-smoke.spec.ts" time="1.106">
+<properties>
+<property name="perf" value="{&quot;ttfb&quot;:208,&quot;domContentLoaded&quot;:226,&quot;load&quot;:227}">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-SMK-06 job feed API returns jobs and the UI renders them @cross" classname="01-smoke.spec.ts" time="1.319">
+</testcase>
+</testsuite>
+<testsuite name="02-navigation.spec.ts" timestamp="2026-12-01T12:57:41.015Z" hostname="chromium" tests="8" failures="0" skipped="0" time="42.932" errors="0">
+<testcase name="TS-02 Navigation &amp; routing › TC-NAV-01 header &quot;Jobs&quot; navigates to /jobs @cross" classname="02-navigation.spec.ts" time="11.376">
+</testcase>
+<testcase name="TS-02 Navigation &amp; routing › TC-NAV-02 &quot;Explore Jobs&quot; CTA navigates to the job feed" classname="02-navigation.spec.ts" time="11.366">
+</testcase>
+<testcase name="TS-02 Navigation &amp; routing › TC-NAV-03 &quot;Join Waitlist&quot; (College) opens the coming-soon page in-app @cross" classname="02-navigation.spec.ts" time="10.976">
+</testcase>
+<testcase name="TS-02 Navigation &amp; routing › TC-NAV-04 deep link / refresh of /coming-soon/college should render the page (not HTTP 404) @cross" classname="02-navigation.spec.ts" time="3.647">
+<properties>
+<property name="issue" value="BUG-001: client-side routes return HTTP 404 on direct load/refresh">
+</property>
+<property name="fail" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\02-navigation-TS-02-Naviga-03ea4-the-page-not-HTTP-404-cross-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TS-02 Navigation &amp; routing › TC-NAV-04 deep link / refresh of /coming-soon/company should render the page (not HTTP 404) @cross" classname="02-navigation.spec.ts" time="0.641">
+<properties>
+<property name="issue" value="BUG-001: client-side routes return HTTP 404 on direct load/refresh">
+</property>
+<property name="fail" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\02-navigation-TS-02-Naviga-fb449-the-page-not-HTTP-404-cross-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TS-02 Navigation &amp; routing › TC-NAV-05 refreshing the waitlist page after in-app navigation keeps the user on the page" classname="02-navigation.spec.ts" time="3.007">
+<properties>
+<property name="issue" value="BUG-001">
+</property>
+<property name="fail" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\02-navigation-TS-02-Naviga-1c083--keeps-the-user-on-the-page-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TS-02 Navigation &amp; routing › TC-NAV-06 unknown URL shows a branded 404 page with a way back home" classname="02-navigation.spec.ts" time="0.583">
+<properties>
+<property name="issue" value="BUG-001 (no custom 404 page; browser default error shown)">
+</property>
+<property name="fail" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\02-navigation-TS-02-Naviga-11b3a-4-page-with-a-way-back-home-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TS-02 Navigation &amp; routing › TC-NAV-07 job detail SEO page opens from /explore and shows the job + apply link" classname="02-navigation.spec.ts" time="1.336">
+</testcase>
+</testsuite>
+<testsuite name="03-signin.spec.ts" timestamp="2026-12-01T12:57:41.015Z" hostname="chromium" tests="9" failures="0" skipped="0" time="44.759" errors="0">
+<testcase name="TS-03 Sign-in &amp; session › TC-AUTH-01 Sign In button disabled while fields are empty @cross" classname="03-signin.spec.ts" time="2.837">
+</testcase>
+<testcase name="TS-03 Sign-in &amp; session › TC-AUTH-02 invalid email format keeps Sign In disabled (client validation)" classname="03-signin.spec.ts" time="2.173">
+</testcase>
+<testcase name="TS-03 Sign-in &amp; session › TC-AUTH-03 wrong credentials → 401 and generic error (no account enumeration)" classname="03-signin.spec.ts" time="2.74">
+</testcase>
+<testcase name="TS-03 Sign-in &amp; session › TC-AUTH-04 password field is masked and the eye toggle reveals it" classname="03-signin.spec.ts" time="2.455">
+</testcase>
+<testcase name="TS-03 Sign-in &amp; session › TC-AUTH-05 &quot;Remember me&quot; should be opt-in (unchecked by default)" classname="03-signin.spec.ts" time="12.599">
+<properties>
+<property name="issue" value="BUG-006: Remember me pre-checked">
+</property>
+<property name="fail" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\03-signin-TS-03-Sign-in-se-05a3e-pt-in-unchecked-by-default--chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TS-03 Sign-in &amp; session › TC-AUTH-06 forgot-password view asks for email and offers &quot;Send Code&quot;" classname="03-signin.spec.ts" time="2.46">
+</testcase>
+<testcase name="TS-03 Sign-in &amp; session › TC-AUTH-07 modal heading has no stray space before &quot;!&quot;" classname="03-signin.spec.ts" time="12.008">
+<properties>
+<property name="issue" value="BUG-007: &quot;Welcome Back !&quot; typo">
+</property>
+<property name="fail" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\03-signin-TS-03-Sign-in-se-03868--has-no-stray-space-before--chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TS-03b Authenticated session (needs CP_EMAIL / CP_PASSWORD in .env) › TC-AUTH-10 valid login → session established, /auth/me returns the user" classname="03-signin.spec.ts" time="2.278">
+</testcase>
+<testcase name="TS-03b Authenticated session (needs CP_EMAIL / CP_PASSWORD in .env) › TC-AUTH-11 session persists across reload and is not readable from JS storage" classname="03-signin.spec.ts" time="5.209">
+<properties>
+<property name="storage" value="{&quot;campuspe_session_token&quot;:&quot;[REDACTED]&quot;}{&quot;campuspe_settings&quot;:&quot;job-boards&quot;,&quot;campuspe_tab&quot;:&quot;overview&quot;,&quot;sentryReplaySession&quot;:&quot;{\&quot;id\&quot;:\&quot;1e7e2d6137f34a84ba452ed905a3ff1a\&quot;,\&quot;started\&quot;:1796129955437,\&quot;lastActivity\&quot;:1796129958989,\&quot;segmentId\&quot;:0,\&quot;sampled\&quot;:\&quot;session\&quot;,\&quot;dirty\&quot;:false}&quot;}">
+</property>
+</properties>
+</testcase>
+</testsuite>
+<testsuite name="04-signup-validation.spec.ts" timestamp="2026-12-01T12:57:41.015Z" hostname="chromium" tests="15" failures="0" skipped="0" time="47.379" errors="0">
+<testcase name="TS-04 Registration validation (Candidate) › TC-REG-00 empty form → Create Account disabled" classname="04-signup-validation.spec.ts" time="2.227">
+</testcase>
+<testcase name="TS-04 Registration validation (Candidate) › TC-REG-01 all fields valid + terms accepted → Create Account enabled" classname="04-signup-validation.spec.ts" time="5.532">
+</testcase>
+<testcase name="TS-04 Registration validation (Candidate) › TC-REG-02 terms not accepted → disabled" classname="04-signup-validation.spec.ts" time="3.258">
+</testcase>
+<testcase name="TS-04 Registration validation (Candidate) › TC-REG-03 password 7 chars (BVA min-1) → disabled + hint" classname="04-signup-validation.spec.ts" time="2.582">
+</testcase>
+<testcase name="TS-04 Registration validation (Candidate) › TC-REG-04 password exactly 8 chars (BVA min) → enabled" classname="04-signup-validation.spec.ts" time="2.738">
+</testcase>
+<testcase name="TS-04 Registration validation (Candidate) › TC-REG-05 password lowercase only → disabled + complexity hint" classname="04-signup-validation.spec.ts" time="2.529">
+</testcase>
+<testcase name="TS-04 Registration validation (Candidate) › TC-REG-06 mobile 9 digits (BVA) → disabled + hint" classname="04-signup-validation.spec.ts" time="2.628">
+</testcase>
+<testcase name="TS-04 Registration validation (Candidate) › TC-REG-07 mobile letters are rejected" classname="04-signup-validation.spec.ts" time="2.46">
+</testcase>
+<testcase name="TS-04 Registration validation (Candidate) › TC-REG-08 mobile starting with 0 (invalid Indian number) → disabled" classname="04-signup-validation.spec.ts" time="2.705">
+</testcase>
+<testcase name="TS-04 Registration validation (Candidate) › TC-REG-09 invalid email &quot;qa@&quot; → disabled + hint" classname="04-signup-validation.spec.ts" time="2.827">
+</testcase>
+<testcase name="TS-04 Registration validation (Candidate) › TC-REG-10 name whitespace only → disabled + hint" classname="04-signup-validation.spec.ts" time="3.519">
+</testcase>
+<testcase name="TS-04 Registration validation (Candidate) › TC-REG-12 name with Unicode (Devanagari) accepted" classname="04-signup-validation.spec.ts" time="2.652">
+</testcase>
+<testcase name="TS-04 Registration validation (Candidate) › TC-REG-11 name input sanitises digits and markup as typed; keeps apostrophe, hyphen, dot, Unicode" classname="04-signup-validation.spec.ts" time="2.976">
+</testcase>
+<testcase name="TS-04 Registration validation (Candidate) › TC-REG-13 field max lengths are enforced (name 100, email 200, password 64)" classname="04-signup-validation.spec.ts" time="5.113">
+</testcase>
+<testcase name="TS-04 Registration validation (Candidate) › TC-REG-14 College and Hiring roles route to waitlist (feature not yet available)" classname="04-signup-validation.spec.ts" time="3.633">
+</testcase>
+</testsuite>
+<testsuite name="05-jobs-search.spec.ts" timestamp="2026-12-01T12:57:41.015Z" hostname="chromium" tests="10" failures="0" skipped="1" time="21.196" errors="0">
+<testcase name="TS-05 Job search, filters &amp; AI assistant › TC-JOB-01 Internship filter: API receives type=Internship and every returned job is an internship" classname="05-jobs-search.spec.ts" time="1.627">
+</testcase>
+<testcase name="TS-05 Job search, filters &amp; AI assistant › TC-JOB-02 Full-Time filter returns only full-time jobs" classname="05-jobs-search.spec.ts" time="1.547">
+</testcase>
+<testcase name="TS-05 Job search, filters &amp; AI assistant › TC-JOB-03 View Details opens the selected job and deep-links it in the URL" classname="05-jobs-search.spec.ts" time="1.545">
+</testcase>
+<testcase name="TS-05 Job search, filters &amp; AI assistant › TC-JOB-04 AI query is parsed into structured filters" classname="05-jobs-search.spec.ts" time="1.619">
+</testcase>
+<testcase name="TS-05 Job search, filters &amp; AI assistant › TC-JOB-05 filters applied by the AI query are visible in the filter bar" classname="05-jobs-search.spec.ts" time="3.201">
+<properties>
+<property name="issue" value="BUG-003: AI-applied filters invisible in UI">
+</property>
+<property name="fail" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\05-jobs-search-TS-05-Job-s-552c1-e-visible-in-the-filter-bar-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TS-05 Job search, filters &amp; AI assistant › TC-JOB-11 after reload, hidden AI query parameters are not silently applied to new filter clicks" classname="05-jobs-search.spec.ts" time="3.017">
+<properties>
+<property name="issue" value="BUG-003 (part B): hidden AI filters persist after reload">
+</property>
+<property name="fail" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\05-jobs-search-TS-05-Job-s-db7a8-pplied-to-new-filter-clicks-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TS-05 Job search, filters &amp; AI assistant › TC-JOB-06 empty-result state offers a recovery action" classname="05-jobs-search.spec.ts" time="2.144">
+</testcase>
+<testcase name="TS-05 Job search, filters &amp; AI assistant › TC-JOB-07 job count shown in UI equals API total for the same filter" classname="05-jobs-search.spec.ts" time="1.749">
+</testcase>
+<testcase name="TS-05 Job search, filters &amp; AI assistant › TC-JOB-08 internship count is consistent between /explore/internships and the Internship filter" classname="05-jobs-search.spec.ts" time="2.979">
+<properties>
+<property name="issue" value="BUG-010: /explore/internships shows 32 openings, Internship filter shows 35">
+</property>
+<property name="fail" value="">
+</property>
+<property name="data" value="explore=32 feed=34">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\05-jobs-search-TS-05-Job-s-83702-s-and-the-Internship-filter-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TS-05 Job search, filters &amp; AI assistant › TC-JOB-09 guest &quot;Auto Apply&quot; prompts sign-up and does not submit an application" classname="05-jobs-search.spec.ts">
+<properties>
+<property name="skip" value="Rate limited (429) on auth/me — re-run after the 15-minute window">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="06-api.spec.ts" timestamp="2026-12-01T12:57:41.015Z" hostname="chromium" tests="11" failures="0" skipped="2" time="30.559" errors="0">
+<testcase name="TS-06 API contract &amp; validation › TC-API-01 GET /auth/me as guest → 200 {data:{user:null}}" classname="06-api.spec.ts">
+<properties>
+<property name="skip" value="Rate limited (429) on auth/me — re-run after the 15-minute window">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="TS-06 API contract &amp; validation › TC-API-02 GET /jobs/live contract: required fields and types on every job" classname="06-api.spec.ts" time="2.725">
+</testcase>
+<testcase name="TS-06 API contract &amp; validation › TC-API-03 pagination: offset=0 and offset=20 pages do not overlap" classname="06-api.spec.ts" time="2.892">
+</testcase>
+<testcase name="TS-06 API contract &amp; validation › TC-API-04 limit boundaries: 1 and 60 accepted; 0 and 61 rejected with 400" classname="06-api.spec.ts" time="3.126">
+</testcase>
+<testcase name="TS-06 API contract &amp; validation › TC-API-05 offset boundaries: 1000 accepted; -1 and 1001 rejected with 400" classname="06-api.spec.ts" time="3.058">
+</testcase>
+<testcase name="TS-06 API contract &amp; validation › TC-API-06 invalid enum / type values rejected with 400 (not 500)" classname="06-api.spec.ts" time="2.514">
+</testcase>
+<testcase name="TS-06 API contract &amp; validation › TC-API-07 validation error message is relevant to the jobs endpoint" classname="06-api.spec.ts" time="2.332">
+<properties>
+<property name="issue" value="BUG-002: &quot;Could not save LinkedIn setup&quot; on jobs endpoint">
+</property>
+<property name="fail" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\06-api-TS-06-API-contract--c7d2d-levant-to-the-jobs-endpoint-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TS-06 API contract &amp; validation › TC-API-08 unknown job id → 404 NOT_FOUND; injection-like id handled the same way" classname="06-api.spec.ts" time="2.482">
+</testcase>
+<testcase name="TS-06 API contract &amp; validation › TC-API-09 data consistency: job detail endpoint matches the feed entry" classname="06-api.spec.ts" time="2.417">
+</testcase>
+<testcase name="TS-06 API contract &amp; validation › TC-API-10 country=india returns only India or remote jobs" classname="06-api.spec.ts" time="3.66">
+<properties>
+<property name="data" value="0 jobs with india=false">
+</property>
+</properties>
+</testcase>
+<testcase name="TS-06 API contract &amp; validation › TC-API-11 POST /auth/login with missing fields → 400 validation (not 500)" classname="06-api.spec.ts">
+<properties>
+<property name="skip" value="Rate limited (429) on auth/login — re-run after the 15-minute window">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="07-security-a11y-responsive.spec.ts" timestamp="2026-12-01T12:57:41.015Z" hostname="chromium" tests="10" failures="0" skipped="0" time="43.927" errors="0">
+<testcase name="TS-07 Security headers (passive, non-intrusive) › TC-SEC-01 document response carries baseline security headers" classname="07-security-a11y-responsive.spec.ts" time="1.564">
+<properties>
+<property name="headers" value="{&quot;strict-transport-security&quot;:&quot;max-age=31536000&quot;,&quot;content-security-policy&quot;:&quot;frame-ancestors &apos;none&apos;; object-src &apos;none&apos;; base-uri &apos;self&apos;; form-action &apos;self&apos; https://wa.me https://api.whatsapp.com&quot;,&quot;x-frame-options&quot;:&quot;DENY&quot;,&quot;x-content-type-options&quot;:&quot;nosniff&quot;,&quot;referrer-policy&quot;:&quot;strict-origin-when-cross-origin&quot;,&quot;permissions-policy&quot;:&quot;camera=(), geolocation=(), payment=(), usb=(), microphone=(self)&quot;,&quot;server&quot;:&quot;AmazonS3&quot;,&quot;x-powered-by&quot;:&quot;(missing)&quot;}">
+</property>
+</properties>
+</testcase>
+<testcase name="TS-07 Security headers (passive, non-intrusive) › TC-SEC-02 API response headers (auth/me)" classname="07-security-a11y-responsive.spec.ts" time="1.713">
+<properties>
+<property name="headers" value="{&quot;access-control-allow-credentials&quot;:&quot;true&quot;,&quot;access-control-allow-headers&quot;:&quot;Content-Type, Authorization, X-Requested-With, x-inbound-secret, x-admin-token, Idempotency-Key&quot;,&quot;access-control-allow-methods&quot;:&quot;GET,POST,PUT,PATCH,DELETE,OPTIONS&quot;,&quot;access-control-allow-origin&quot;:&quot;https://preprod-5927.campuspe.com&quot;,&quot;content-length&quot;:&quot;42&quot;,&quot;content-type&quot;:&quot;text/html; charset=utf-8&quot;,&quot;cross-origin-opener-policy&quot;:&quot;same-origin&quot;,&quot;date&quot;:&quot;Tue, 01 Dec 2026 13:01:02 GMT&quot;,&quot;etag&quot;:&quot;W/\&quot;2a-UpTsLJ74nYuiLgNgEwlQMxGqwrE\&quot;&quot;,&quot;origin-agent-cluster&quot;:&quot;?1&quot;,&quot;ratelimit&quot;:&quot;\&quot;50-in-15min\&quot;; r=0; t=701&quot;,&quot;ratelimit-policy&quot;:&quot;\&quot;50-in-15min\&quot;; q=50; w=900; pk=:ODVhNDhiMTA5Y2Rk:&quot;,&quot;referrer-policy&quot;:&quot;no-referrer&quot;,&quot;retry-after&quot;:&quot;701&quot;,&quot;strict-transport-security&quot;:&quot;max-age=31536000; includeSubDomains&quot;,&quot;vary&quot;:&quot;Origin&quot;,&quot;x-content-type-options&quot;:&quot;nosniff&quot;,&quot;x-dns-prefetch-control&quot;:&quot;off&quot;,&quot;x-download-options&quot;:&quot;noopen&quot;,&quot;x-frame-options&quot;:&quot;SAMEORIGIN&quot;,&quot;x-permitted-cross-domain-policies&quot;:&quot;none&quot;,&quot;x-robots-tag&quot;:&quot;noindex, nofollow&quot;,&quot;x-xss-protection&quot;:&quot;0&quot;}">
+</property>
+</properties>
+</testcase>
+<testcase name="TS-07 Security headers (passive, non-intrusive) › TC-SEC-03 auth/me (user identity) response should not be cacheable" classname="07-security-a11y-responsive.spec.ts" time="1.828">
+<properties>
+<property name="issue" value="BUG-012: no Cache-Control on /api/auth/me">
+</property>
+<property name="fail" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\07-security-a11y-responsiv-a76b5-nse-should-not-be-cacheable-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TS-08 Accessibility (axe-core WCAG 2.1 A/AA) › TC-A11Y-01 / has no critical accessibility violations" classname="07-security-a11y-responsive.spec.ts" time="4.58">
+<properties>
+<property name="axe" value="[{&quot;id&quot;:&quot;aria-hidden-focus&quot;,&quot;impact&quot;:&quot;serious&quot;,&quot;nodes&quot;:1,&quot;help&quot;:&quot;ARIA hidden element must not be focusable or contain focusable elements&quot;},{&quot;id&quot;:&quot;color-contrast&quot;,&quot;impact&quot;:&quot;serious&quot;,&quot;nodes&quot;:19,&quot;help&quot;:&quot;Elements must meet minimum color contrast ratio thresholds&quot;}]">
+</property>
+</properties>
+</testcase>
+<testcase name="TS-08 Accessibility (axe-core WCAG 2.1 A/AA) › TC-A11Y-01 /jobs has no critical accessibility violations" classname="07-security-a11y-responsive.spec.ts" time="12.581">
+<properties>
+<property name="axe" value="[{&quot;id&quot;:&quot;color-contrast&quot;,&quot;impact&quot;:&quot;serious&quot;,&quot;nodes&quot;:88,&quot;help&quot;:&quot;Elements must meet minimum color contrast ratio thresholds&quot;},{&quot;id&quot;:&quot;label-content-name-mismatch&quot;,&quot;impact&quot;:&quot;serious&quot;,&quot;nodes&quot;:1,&quot;help&quot;:&quot;Elements must have their visible text as part of their accessible name&quot;}]">
+</property>
+</properties>
+</testcase>
+<testcase name="TS-08 Accessibility (axe-core WCAG 2.1 A/AA) › TC-A11Y-02 Sign In modal is keyboard operable and closes with Escape" classname="07-security-a11y-responsive.spec.ts" time="2.557">
+</testcase>
+<testcase name="TS-09 Responsive layout › TC-RWD-01 no horizontal scroll at 360px on home and jobs @cross" classname="07-security-a11y-responsive.spec.ts" time="3.873">
+</testcase>
+<testcase name="TS-09 Responsive layout › TC-RWD-01 no horizontal scroll at 768px on home and jobs @cross" classname="07-security-a11y-responsive.spec.ts" time="3.479">
+</testcase>
+<testcase name="TS-09 Responsive layout › TC-RWD-01 no horizontal scroll at 1024px on home and jobs @cross" classname="07-security-a11y-responsive.spec.ts" time="7.751">
+</testcase>
+<testcase name="TS-09 Responsive layout › TC-RWD-01 no horizontal scroll at 1440px on home and jobs @cross" classname="07-security-a11y-responsive.spec.ts" time="4.001">
+</testcase>
+</testsuite>
+<testsuite name="08-content-ux-ai.spec.ts" timestamp="2026-12-01T12:57:41.015Z" hostname="chromium" tests="12" failures="0" skipped="0" time="64.81" errors="0">
+<testcase name="TS-10 Content consistency &amp; UX › TC-CNT-01 homepage statistics are consistent with each other and with live data" classname="08-content-ux-ai.spec.ts" time="4.478">
+<properties>
+<property name="issue" value="BUG-004: contradictory platform statistics">
+</property>
+<property name="fail" value="">
+</property>
+<property name="data" value="{&quot;jobsClaim&quot;:&quot;100&quot;,&quot;studentsClaim&quot;:&quot;800&quot;,&quot;profilesClaim&quot;:&quot;250,000&quot;,&quot;collegesClaim&quot;:&quot;130&quot;,&quot;universitiesClaim&quot;:&quot;500&quot;,&quot;liveJobs&quot;:4186}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\08-content-ux-ai-TS-10-Con-44139-ch-other-and-with-live-data-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TS-10 Content consistency &amp; UX › TC-CNT-02 job locations use consistent capitalisation" classname="08-content-ux-ai.spec.ts" time="2.531">
+<properties>
+<property name="issue" value="BUG-009: lowercase city names e.g. &quot;bengaluru, India&quot;">
+</property>
+<property name="fail" value="">
+</property>
+<property name="data" value="[&quot;coimbatore, India&quot;,&quot;hosur road bangalore, India&quot;]">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\08-content-ux-ai-TS-10-Con-a2a4c-e-consistent-capitalisation-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TS-10 Content consistency &amp; UX › TC-CNT-03 job titles / skills are clean (no timestamps, no double spaces)" classname="08-content-ux-ai.spec.ts" time="2.461">
+<properties>
+<property name="issue" value="BUG-011: data-quality issues in ingested job titles">
+</property>
+<property name="fail" value="">
+</property>
+<property name="data" value="[&quot;Talent  Acquisition Internship&quot;,&quot;Talent Acquisition Intern- Product  hiring&quot;]">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\08-content-ux-ai-TS-10-Con-4fc13-imestamps-no-double-spaces--chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TS-10 Content consistency &amp; UX › TC-UX-01 &quot;Find Candidates Now&quot; shows an in-app result/confirmation (UI promises &quot;ranked shortlists instantly&quot;)" classname="08-content-ux-ai.spec.ts" time="9.997">
+<properties>
+<property name="issue" value="BUG-008: CTA only opens a mailto: draft, no in-app feedback">
+</property>
+<property name="fail" value="">
+</property>
+<property name="data" value="{&quot;mailto&quot;:&quot;mailto:contactus@campuspe.com?subject=Find%20candidates%20on%20CampusPe&amp;body=Hi%20CampusPe%20team%2C%0A%0APlease%20help%&quot;,&quot;urlChanged&quot;:false,&quot;dialogVisible&quot;:false}">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\08-content-ux-ai-TS-10-Con-33f2a-anked-shortlists-instantly--chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TS-10 Content consistency &amp; UX › TC-UX-02 &quot;Find Candidates Now&quot; is disabled while the JD is empty" classname="08-content-ux-ai.spec.ts" time="12.925">
+<properties>
+<property name="issue" value="BUG-008">
+</property>
+<property name="fail" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\08-content-ux-ai-TS-10-Con-4cda6-abled-while-the-JD-is-empty-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TS-10 Content consistency &amp; UX › TC-A11Y-03 aria-hidden regions contain no keyboard-focusable elements" classname="08-content-ux-ai.spec.ts" time="2.24">
+<properties>
+<property name="issue" value="BUG-014: inactive carousel slide aria-hidden but its controls stay focusable">
+</property>
+<property name="fail" value="">
+</property>
+<property name="data" value="[&quot;a \&quot;See full student experience\&quot; in ._slide_1lvai_17 _bg2_1lvai_642&quot;,&quot;a \&quot;Explore all college rankings &amp; verified \&quot; in ._slide_1lvai_17 _bg3_1lvai_107&quot;,&quot;textarea \&quot;Job description\&quot; in ._page_1arj9_61&quot;,&quot;button \&quot;Find Candidates Now\&quot; in ._page_1arj9_61&quot;,&quot;button \&quot;Upload JD\&quot; in ._page_1arj9_61&quot;,&quot;button \&quot;Explore 20+ roles\&quot; in ._page_1arj9_61&quot;,&quot;button \&quot;Product Design Intern↗Figma, wireframing\&quot; in ._page_1arj9_61&quot;,&quot;button \&quot;Frontend Eng (React)↗React, TypeScript, \&quot; in ._page_1arj9_61&quot;,&quot;button \&quot;Associate Data Analyst↗SQL, Python, Exce\&quot; in ._page_1arj9_61&quot;]">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\08-content-ux-ai-TS-10-Con-8b871-keyboard-focusable-elements-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TS-10 Content consistency &amp; UX › TC-CNT-04 footer links lead somewhere (no &quot;#&quot; placeholders for policies/company pages)" classname="08-content-ux-ai.spec.ts" time="2.18">
+<properties>
+<property name="issue" value="BUG-016: footer placeholder links incl. Grievance Redressal / Refund policy">
+</property>
+<property name="fail" value="">
+</property>
+<property name="data" value="[&quot;Part-time &amp; Gig&quot;,&quot;Application Tracker&quot;,&quot;Admissions&quot;,&quot;Fee Collection&quot;,&quot;Placements&quot;,&quot;About Us&quot;,&quot;Blogs&quot;,&quot;Careers&quot;,&quot;Refund &amp; Cancellation Policy&quot;,&quot;Cookie Policy&quot;,&quot;Grievance Redressal&quot;,&quot;Job &amp; Internship Disclaimer&quot;,&quot;View all policies →&quot;]">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\08-content-ux-ai-TS-10-Con-97ac3-for-policies-company-pages--chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TS-10 Content consistency &amp; UX › TC-CNT-05 sign-up &quot;Privacy Policy&quot; link opens a real page" classname="08-content-ux-ai.spec.ts" time="3.399">
+<properties>
+<property name="data" value="https://www.campuspe.com/privacy">
+</property>
+</properties>
+</testcase>
+<testcase name="TS-10 Content consistency &amp; UX › TC-CNT-06 sign-up &quot;Terms of Service&quot; is a link to the terms the user must agree to" classname="08-content-ux-ai.spec.ts" time="2.615">
+<properties>
+<property name="issue" value="BUG-020: Terms of Service is plain text, not a link">
+</property>
+<property name="fail" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\08-content-ux-ai-TS-10-Con-e0cb4-erms-the-user-must-agree-to-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TS-10 Content consistency &amp; UX › TC-UX-03 typed JD is not lost while the user is in the section (carousel must not auto-advance)" classname="08-content-ux-ai.spec.ts" time="14.743">
+</testcase>
+<testcase name="TS-11 AI resume matching (opt-in: RUN_AI=1 — each upload creates a lead record) › TC-AI-01 synthetic React-fresher resume: skills extracted and matches are relevant" classname="08-content-ux-ai.spec.ts" time="5.765">
+<properties>
+<property name="issue" value="BUG-017: irrelevant matches for React fresher">
+</property>
+<property name="fail" value="">
+</property>
+<property name="ai-parse" value="{&quot;token&quot;:&quot;abba1ba7-9c50-45f6-956b-de3c88c6890f&quot;,&quot;leadId&quot;:&quot;bc15b3c3-9a3e-4563-b48e-a1ef8b285c7b&quot;,&quot;skills&quot;:[&quot;react&quot;,&quot;typescript&quot;,&quot;javascript&quot;,&quot;html&quot;,&quot;css&quot;,&quot;tailwind&quot;,&quot;redux&quot;,&quot;git&quot;,&quot;rest api&quot;,&quot;jest&quot;],&quot;years&quot;:0,&quot;strongMatches&quot;:1,&quot;jobsScored&quot;:4329}">
+</property>
+<property name="ai-matches" value="[[&quot;Junior QA Analyst&quot;,&quot;Decisions&quot;,&quot;Mumbai, Maharashtra, India&quot;]]">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\08-content-ux-ai-TS-11-AI--add5b-ed-and-matches-are-relevant-chromium\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TC-AI-02 resume picker accepts only .pdf/.docx (no upload performed)" classname="08-content-ux-ai.spec.ts" time="1.476">
+</testcase>
+</testsuite>
+<testsuite name="01-smoke.spec.ts" timestamp="2026-12-01T12:57:41.015Z" hostname="firefox" tests="6" failures="0" skipped="0" time="14.428" errors="0">
+<testcase name="TC-SMK-01 / loads with HTTP 200, title and content @cross" classname="01-smoke.spec.ts" time="4.846">
+<properties>
+<property name="perf" value="{&quot;ttfb&quot;:271,&quot;domContentLoaded&quot;:1013,&quot;load&quot;:1704}">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-SMK-02 /jobs loads with HTTP 200, title and content @cross" classname="01-smoke.spec.ts" time="2.872">
+<properties>
+<property name="perf" value="{&quot;ttfb&quot;:190,&quot;domContentLoaded&quot;:765,&quot;load&quot;:918}">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-SMK-03 /explore loads with HTTP 200, title and content @cross" classname="01-smoke.spec.ts" time="1.383">
+<properties>
+<property name="perf" value="{&quot;ttfb&quot;:128,&quot;domContentLoaded&quot;:164,&quot;load&quot;:189}">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-SMK-04 /explore/internships loads with HTTP 200, title and content @cross" classname="01-smoke.spec.ts" time="1.508">
+<properties>
+<property name="perf" value="{&quot;ttfb&quot;:138,&quot;domContentLoaded&quot;:183,&quot;load&quot;:210}">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-SMK-05 /explore/full-time-jobs loads with HTTP 200, title and content @cross" classname="01-smoke.spec.ts" time="1.652">
+<properties>
+<property name="perf" value="{&quot;ttfb&quot;:265,&quot;domContentLoaded&quot;:337,&quot;load&quot;:367}">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-SMK-06 job feed API returns jobs and the UI renders them @cross" classname="01-smoke.spec.ts" time="2.167">
+</testcase>
+</testsuite>
+<testsuite name="02-navigation.spec.ts" timestamp="2026-12-01T12:57:41.015Z" hostname="firefox" tests="4" failures="0" skipped="0" time="69.781" errors="1">
+<testcase name="TS-02 Navigation &amp; routing › TC-NAV-01 header &quot;Jobs&quot; navigates to /jobs @cross" classname="02-navigation.spec.ts" time="62.832">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\02-navigation-TS-02-Naviga-223df-obs-navigates-to-jobs-cross-firefox\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\02-navigation-TS-02-Naviga-223df-obs-navigates-to-jobs-cross-firefox\error-context.md]]
+
+[[ATTACHMENT|..\test-results\02-navigation-TS-02-Naviga-223df-obs-navigates-to-jobs-cross-firefox\trace.zip]]
+]]>
+</system-out>
+<error message="Tearing down &quot;context&quot; exceeded the test timeout of 60000ms." type="Error">
+<![CDATA[  [firefox] › 02-navigation.spec.ts:4:3 › TS-02 Navigation & routing › TC-NAV-01 header "Jobs" navigates to /jobs @cross 
+
+    Tearing down "context" exceeded the test timeout of 60000ms.
+
+    Error: browserContext.close: Test ended.
+    Browser logs:
+
+    <launching> C:\Users\ranja\AppData\Local\ms-playwright\firefox-1572\firefox\firefox.exe -no-remote -wait-for-browser -foreground -profile C:\Users\ranja\AppData\Local\Temp\playwright_firefoxdev_profile-jTbbzE -juggler-pipe -silent
+    <launched> pid=6124
+    [pid=6124][err] JavaScript warning: resource://services-settings/Utils.sys.mjs, line 125: unreachable code after return statement
+    [pid=6124][out] 
+    [pid=6124][out] Juggler listening to the pipe
+    [pid=6124][out] console.error: "Warning: unrecognized command line flag" "-foreground"
+    [pid=6124][err] JavaScript error: chrome://juggler/content/Helper.js, line 82: NS_ERROR_FAILURE: Component returned failure code: 0x80004005 (NS_ERROR_FAILURE) [nsIWebProgress.removeProgressListener]
+    [pid=6124][err] [ERROR shell_windows::limited_access_features] Error generating feature token: NS_ERROR_FAILURE
+    [pid=6124][err] [ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Unspecified error" }
+    [pid=6124][out] console.error: (new NotFoundError("Could not find fa0fc42c-d91d-fca7-34eb-806ff46062dc in cache or dump", "resource://services-settings/Attachments.sys.mjs", 48))
+    [pid=6124][out] console.warn: "Unable to find the attachment for" "fa0fc42c-d91d-fca7-34eb-806ff46062dc"
+    [pid=6124][err] [ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Unspecified error" }
+    [pid=6124][err] [ERROR shell_windows::taskbar::shortcut] Error matching shortcut: Error { code: HRESULT(0x80004005), message: "Unspecified error" }
+    [pid=6124][err] JavaScript warning: https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js, line 5: Script terminated by timeout at:
+    [pid=6124][err] _t@https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:5:6435
+    [pid=6124][err] i@https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:21:4603
+    [pid=6124][err] EventListener.handleEvent*Fm/<@https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:21:4886
+    [pid=6124][err] Fm@https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:21:4846
+    [pid=6124][err] Mc@https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:10:2095
+    [pid=6124][err] Vh@https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:21:16884
+    [pid=6124][err] mC@https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:24:38509
+    [pid=6124][err] @https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:103:105356
+    [pid=6124][err] 
+    [pid=6124][err] JavaScript error: chrome://juggler/content/Helper.js, line 82: NS_ERROR_FAILURE: Component returned failure code: 0x80004005 (NS_ERROR_FAILURE) [nsIWebProgress.removeProgressListener]
+    [pid=6124][out] 
+    [pid=6124][out]         ERROR: error in channel "content::13/15/2": exception while running method "adoptNode" in namespace "page": Failed to find frame with id = subframe-17179869185 _adoptNode@chrome://juggler/content/content/PageAgent.js:384:13
+    [pid=6124][out] _onMessageInternal@chrome://juggler/content/SimpleChannel.js:237:37
+    [pid=6124][out] _onMessage@chrome://juggler/content/SimpleChannel.js:194:12
+    [pid=6124][out] bindToActor/actor.receiveMessage@chrome://juggler/content/SimpleChannel.js:39:44
+    [pid=6124][out]  _onMessageInternal@chrome://juggler/content/SimpleChannel.js:208:24
+    [pid=6124][out] _onMessage@chrome://juggler/content/SimpleChannel.js:194:12
+    [pid=6124][out] bindToActor/actor.receiveMessage@chrome://juggler/content/SimpleChannel.js:39:44
+    [pid=6124][out] 
+    [pid=6124][err] JavaScript warning: https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js, line 5: Script terminated by timeout at:
+    [pid=6124][err] _t@https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:5:6435
+    [pid=6124][err] i@https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:21:4603
+    [pid=6124][err] EventListener.handleEvent*Fm/<@https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:21:4886
+    [pid=6124][err] Fm@https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:21:4846
+    [pid=6124][err] Mc@https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:10:2095
+    [pid=6124][err] Vh@https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:21:16884
+    [pid=6124][err] mC@https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:24:38509
+    [pid=6124][err] @https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:103:105356
+    [pid=6124][err] 
+    [pid=6124][err] JavaScript error: chrome://juggler/content/Helper.js, line 82: NS_ERROR_FAILURE: Component returned failure code: 0x80004005 (NS_ERROR_FAILURE) [nsIWebProgress.removeProgressListener]
+    [pid=6124][err] JavaScript error: chrome://juggler/content/content/FrameTree.js, line 553: TypeError: can't access property "windowGlobalChild", this.domWindow() is undefined
+    [pid=6124][err] JavaScript error: chrome://juggler/content/Helper.js, line 82: NS_ERROR_FAILURE: Component returned failure code: 0x80004005 (NS_ERROR_FAILURE) [nsIWebProgress.removeProgressListener]
+    [pid=6124][err] JavaScript error: chrome://juggler/content/Helper.js, line 82: NS_ERROR_FAILURE: Component returned failure code: 0x80004005 (NS_ERROR_FAILURE) [nsIWebProgress.removeProgressListener]
+    [pid=6124][err] JavaScript error: chrome://juggler/content/content/FrameTree.js, line 553: TypeError: can't access property "windowGlobalChild", this.domWindow() is undefined
+    [pid=6124][err] JavaScript error: chrome://juggler/content/Helper.js, line 82: NS_ERROR_FAILURE: Component returned failure code: 0x80004005 (NS_ERROR_FAILURE) [nsIWebProgress.removeProgressListener]
+    [pid=6124][err] JavaScript error: chrome://juggler/content/Helper.js, line 82: NS_ERROR_FAILURE: Component returned failure code: 0x80004005 (NS_ERROR_FAILURE) [nsIWebProgress.removeProgressListener]
+    [pid=6124][err] JavaScript error: chrome://juggler/content/content/FrameTree.js, line 553: TypeError: can't access property "windowGlobalChild", this.domWindow() is undefined
+    [pid=6124][err] JavaScript error: chrome://juggler/content/Helper.js, line 82: NS_ERROR_FAILURE: Component returned failure code: 0x80004005 (NS_ERROR_FAILURE) [nsIWebProgress.removeProgressListener]
+    [pid=6124][err] JavaScript error: chrome://juggler/content/Helper.js, line 82: NS_ERROR_FAILURE: Component returned failure code: 0x80004005 (NS_ERROR_FAILURE) [nsIWebProgress.removeProgressListener]
+    [pid=6124][out]       
+    [pid=6124][out]         ERROR: error in channel "content::24/30/2": exception while running method "adoptNode" in namespace "page": Failed to find frame with id = subframe-25769803777 _adoptNode@chrome://juggler/content/content/PageAgent.js:384:13
+    [pid=6124][out] _onMessageInternal@chrome://juggler/content/SimpleChannel.js:237:37
+    [pid=6124][out] _onMessage@chrome://juggler/content/SimpleChannel.js:194:12
+    [pid=6124][out] bindToActor/actor.receiveMessage@chrome://juggler/content/SimpleChannel.js:39:44
+    [pid=6124][out]  _onMessageInternal@chrome://juggler/content/SimpleChannel.js:208:24
+    [pid=6124][out] _onMessage@chrome://juggler/content/SimpleChannel.js:194:12
+    [pid=6124][out] bindToActor/actor.receiveMessage@chrome://juggler/content/SimpleChannel.js:39:44
+    [pid=6124][out] 
+    [pid=6124][err] JavaScript warning: https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js, line 5: Script terminated by timeout at:
+    [pid=6124][err] ft/</<@https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:5:6108
+    [pid=6124][err] Ae@https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:5:2425
+    [pid=6124][err] ft/<@https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:5:6103
+    [pid=6124][err] _t@https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:5:6452
+    [pid=6124][err] i@https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:21:4603
+    [pid=6124][err] EventListener.handleEvent*Fm/<@https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:21:4886
+    [pid=6124][err] Fm@https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:21:4846
+    [pid=6124][err] Mc@https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:10:2095
+    [pid=6124][err] Vh@https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:21:16884
+    [pid=6124][err] mC@https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:24:38509
+    [pid=6124][err] @https://preprod-5927.campuspe.com/assets/main-BFI5YBDI.js:103:105356
+    [pid=6124][err] 
+    [pid=6124][err] JavaScript error: chrome://juggler/content/Helper.js, line 82: NS_ERROR_FAILURE: Component returned failure code: 0x80004005 (NS_ERROR_FAILURE) [nsIWebProgress.removeProgressListener]
+    [pid=6124][out]       
+    [pid=6124][out]         ERROR: error in channel "content::26/33/2": exception while running method "adoptNode" in namespace "page": Failed to find frame with id = subframe-27917287425 _adoptNode@chrome://juggler/content/content/PageAgent.js:384:13
+    [pid=6124][out] _onMessageInternal@chrome://juggler/content/SimpleChannel.js:237:37
+    [pid=6124][out] _onMessage@chrome://juggler/content/SimpleChannel.js:194:12
+    [pid=6124][out] bindToActor/actor.receiveMessage@chrome://juggler/content/SimpleChannel.js:39:44
+    [pid=6124][out]  _onMessageInternal@chrome://juggler/content/SimpleChannel.js:208:24
+    [pid=6124][out] _onMessage@chrome://juggler/content/SimpleChannel.js:194:12
+    [pid=6124][out] bindToActor/actor.receiveMessage@chrome://juggler/content/SimpleChannel.js:39:44
+    [pid=6124][out] 
+    [pid=6124] <gracefully close start>
+    [pid=6124] <kill>
+    [pid=6124] <will force kill>
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\02-navigation-TS-02-Naviga-223df-obs-navigates-to-jobs-cross-firefox\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\02-navigation-TS-02-Naviga-223df-obs-navigates-to-jobs-cross-firefox\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\02-navigation-TS-02-Naviga-223df-obs-navigates-to-jobs-cross-firefox\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\02-navigation-TS-02-Naviga-223df-obs-navigates-to-jobs-cross-firefox\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="TS-02 Navigation &amp; routing › TC-NAV-03 &quot;Join Waitlist&quot; (College) opens the coming-soon page in-app @cross" classname="02-navigation.spec.ts" time="4.787">
+</testcase>
+<testcase name="TS-02 Navigation &amp; routing › TC-NAV-04 deep link / refresh of /coming-soon/college should render the page (not HTTP 404) @cross" classname="02-navigation.spec.ts" time="1.157">
+<properties>
+<property name="issue" value="BUG-001: client-side routes return HTTP 404 on direct load/refresh">
+</property>
+<property name="fail" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\02-navigation-TS-02-Naviga-03ea4-the-page-not-HTTP-404-cross-firefox\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TS-02 Navigation &amp; routing › TC-NAV-04 deep link / refresh of /coming-soon/company should render the page (not HTTP 404) @cross" classname="02-navigation.spec.ts" time="1.005">
+<properties>
+<property name="issue" value="BUG-001: client-side routes return HTTP 404 on direct load/refresh">
+</property>
+<property name="fail" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\02-navigation-TS-02-Naviga-fb449-the-page-not-HTTP-404-cross-firefox\error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="03-signin.spec.ts" timestamp="2026-12-01T12:57:41.015Z" hostname="firefox" tests="1" failures="0" skipped="0" time="3.025" errors="0">
+<testcase name="TS-03 Sign-in &amp; session › TC-AUTH-01 Sign In button disabled while fields are empty @cross" classname="03-signin.spec.ts" time="3.025">
+</testcase>
+</testsuite>
+<testsuite name="07-security-a11y-responsive.spec.ts" timestamp="2026-12-01T12:57:41.015Z" hostname="firefox" tests="4" failures="0" skipped="0" time="18.554" errors="0">
+<testcase name="TS-09 Responsive layout › TC-RWD-01 no horizontal scroll at 360px on home and jobs @cross" classname="07-security-a11y-responsive.spec.ts" time="4.314">
+</testcase>
+<testcase name="TS-09 Responsive layout › TC-RWD-01 no horizontal scroll at 768px on home and jobs @cross" classname="07-security-a11y-responsive.spec.ts" time="4.704">
+</testcase>
+<testcase name="TS-09 Responsive layout › TC-RWD-01 no horizontal scroll at 1024px on home and jobs @cross" classname="07-security-a11y-responsive.spec.ts" time="4.648">
+</testcase>
+<testcase name="TS-09 Responsive layout › TC-RWD-01 no horizontal scroll at 1440px on home and jobs @cross" classname="07-security-a11y-responsive.spec.ts" time="4.888">
+</testcase>
+</testsuite>
+<testsuite name="01-smoke.spec.ts" timestamp="2026-12-01T12:57:41.015Z" hostname="webkit" tests="6" failures="0" skipped="0" time="14.287" errors="0">
+<testcase name="TC-SMK-01 / loads with HTTP 200, title and content @cross" classname="01-smoke.spec.ts" time="4.04">
+<properties>
+<property name="perf" value="{&quot;ttfb&quot;:181,&quot;domContentLoaded&quot;:767,&quot;load&quot;:1360}">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-SMK-02 /jobs loads with HTTP 200, title and content @cross" classname="01-smoke.spec.ts" time="2.514">
+<properties>
+<property name="perf" value="{&quot;ttfb&quot;:120,&quot;domContentLoaded&quot;:535,&quot;load&quot;:688}">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-SMK-03 /explore loads with HTTP 200, title and content @cross" classname="01-smoke.spec.ts" time="1.467">
+<properties>
+<property name="perf" value="{&quot;ttfb&quot;:111,&quot;domContentLoaded&quot;:267,&quot;load&quot;:271}">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-SMK-04 /explore/internships loads with HTTP 200, title and content @cross" classname="01-smoke.spec.ts" time="1.587">
+<properties>
+<property name="perf" value="{&quot;ttfb&quot;:184,&quot;domContentLoaded&quot;:344,&quot;load&quot;:349}">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-SMK-05 /explore/full-time-jobs loads with HTTP 200, title and content @cross" classname="01-smoke.spec.ts" time="1.511">
+<properties>
+<property name="perf" value="{&quot;ttfb&quot;:142,&quot;domContentLoaded&quot;:328,&quot;load&quot;:333}">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-SMK-06 job feed API returns jobs and the UI renders them @cross" classname="01-smoke.spec.ts" time="3.168">
+</testcase>
+</testsuite>
+<testsuite name="02-navigation.spec.ts" timestamp="2026-12-01T12:57:41.015Z" hostname="webkit" tests="4" failures="0" skipped="0" time="8.864" errors="0">
+<testcase name="TS-02 Navigation &amp; routing › TC-NAV-01 header &quot;Jobs&quot; navigates to /jobs @cross" classname="02-navigation.spec.ts" time="3.581">
+</testcase>
+<testcase name="TS-02 Navigation &amp; routing › TC-NAV-03 &quot;Join Waitlist&quot; (College) opens the coming-soon page in-app @cross" classname="02-navigation.spec.ts" time="3.421">
+</testcase>
+<testcase name="TS-02 Navigation &amp; routing › TC-NAV-04 deep link / refresh of /coming-soon/college should render the page (not HTTP 404) @cross" classname="02-navigation.spec.ts" time="0.956">
+<properties>
+<property name="issue" value="BUG-001: client-side routes return HTTP 404 on direct load/refresh">
+</property>
+<property name="fail" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\02-navigation-TS-02-Naviga-03ea4-the-page-not-HTTP-404-cross-webkit\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TS-02 Navigation &amp; routing › TC-NAV-04 deep link / refresh of /coming-soon/company should render the page (not HTTP 404) @cross" classname="02-navigation.spec.ts" time="0.906">
+<properties>
+<property name="issue" value="BUG-001: client-side routes return HTTP 404 on direct load/refresh">
+</property>
+<property name="fail" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\02-navigation-TS-02-Naviga-fb449-the-page-not-HTTP-404-cross-webkit\error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="03-signin.spec.ts" timestamp="2026-12-01T12:57:41.015Z" hostname="webkit" tests="1" failures="0" skipped="0" time="3.472" errors="0">
+<testcase name="TS-03 Sign-in &amp; session › TC-AUTH-01 Sign In button disabled while fields are empty @cross" classname="03-signin.spec.ts" time="3.472">
+</testcase>
+</testsuite>
+<testsuite name="07-security-a11y-responsive.spec.ts" timestamp="2026-12-01T12:57:41.015Z" hostname="webkit" tests="4" failures="0" skipped="0" time="24.053" errors="0">
+<testcase name="TS-09 Responsive layout › TC-RWD-01 no horizontal scroll at 360px on home and jobs @cross" classname="07-security-a11y-responsive.spec.ts" time="5.508">
+</testcase>
+<testcase name="TS-09 Responsive layout › TC-RWD-01 no horizontal scroll at 768px on home and jobs @cross" classname="07-security-a11y-responsive.spec.ts" time="5.96">
+</testcase>
+<testcase name="TS-09 Responsive layout › TC-RWD-01 no horizontal scroll at 1024px on home and jobs @cross" classname="07-security-a11y-responsive.spec.ts" time="6.143">
+</testcase>
+<testcase name="TS-09 Responsive layout › TC-RWD-01 no horizontal scroll at 1440px on home and jobs @cross" classname="07-security-a11y-responsive.spec.ts" time="6.442">
+</testcase>
+</testsuite>
+<testsuite name="01-smoke.spec.ts" timestamp="2026-12-01T12:57:41.015Z" hostname="mobile-chrome" tests="6" failures="0" skipped="0" time="11.828" errors="0">
+<testcase name="TC-SMK-01 / loads with HTTP 200, title and content @cross" classname="01-smoke.spec.ts" time="2.599">
+<properties>
+<property name="perf" value="{&quot;ttfb&quot;:165,&quot;domContentLoaded&quot;:490,&quot;load&quot;:491}">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-SMK-02 /jobs loads with HTTP 200, title and content @cross" classname="01-smoke.spec.ts" time="3.022">
+<properties>
+<property name="perf" value="{&quot;ttfb&quot;:159,&quot;domContentLoaded&quot;:540,&quot;load&quot;:541}">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-SMK-03 /explore loads with HTTP 200, title and content @cross" classname="01-smoke.spec.ts" time="1.426">
+<properties>
+<property name="perf" value="{&quot;ttfb&quot;:122,&quot;domContentLoaded&quot;:164,&quot;load&quot;:166}">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-SMK-04 /explore/internships loads with HTTP 200, title and content @cross" classname="01-smoke.spec.ts" time="1.255">
+<properties>
+<property name="perf" value="{&quot;ttfb&quot;:87,&quot;domContentLoaded&quot;:131,&quot;load&quot;:133}">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-SMK-05 /explore/full-time-jobs loads with HTTP 200, title and content @cross" classname="01-smoke.spec.ts" time="1.833">
+<properties>
+<property name="perf" value="{&quot;ttfb&quot;:380,&quot;domContentLoaded&quot;:457,&quot;load&quot;:462}">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-SMK-06 job feed API returns jobs and the UI renders them @cross" classname="01-smoke.spec.ts" time="1.693">
+</testcase>
+</testsuite>
+<testsuite name="02-navigation.spec.ts" timestamp="2026-12-01T12:57:41.015Z" hostname="mobile-chrome" tests="4" failures="0" skipped="0" time="6.685" errors="0">
+<testcase name="TS-02 Navigation &amp; routing › TC-NAV-01 header &quot;Jobs&quot; navigates to /jobs @cross" classname="02-navigation.spec.ts" time="2.846">
+</testcase>
+<testcase name="TS-02 Navigation &amp; routing › TC-NAV-03 &quot;Join Waitlist&quot; (College) opens the coming-soon page in-app @cross" classname="02-navigation.spec.ts" time="2.301">
+</testcase>
+<testcase name="TS-02 Navigation &amp; routing › TC-NAV-04 deep link / refresh of /coming-soon/college should render the page (not HTTP 404) @cross" classname="02-navigation.spec.ts" time="0.776">
+<properties>
+<property name="issue" value="BUG-001: client-side routes return HTTP 404 on direct load/refresh">
+</property>
+<property name="fail" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\02-navigation-TS-02-Naviga-03ea4-the-page-not-HTTP-404-cross-mobile-chrome\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TS-02 Navigation &amp; routing › TC-NAV-04 deep link / refresh of /coming-soon/company should render the page (not HTTP 404) @cross" classname="02-navigation.spec.ts" time="0.762">
+<properties>
+<property name="issue" value="BUG-001: client-side routes return HTTP 404 on direct load/refresh">
+</property>
+<property name="fail" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\02-navigation-TS-02-Naviga-fb449-the-page-not-HTTP-404-cross-mobile-chrome\error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="03-signin.spec.ts" timestamp="2026-12-01T12:57:41.015Z" hostname="mobile-chrome" tests="1" failures="0" skipped="0" time="2.732" errors="0">
+<testcase name="TS-03 Sign-in &amp; session › TC-AUTH-01 Sign In button disabled while fields are empty @cross" classname="03-signin.spec.ts" time="2.732">
+</testcase>
+</testsuite>
+<testsuite name="07-security-a11y-responsive.spec.ts" timestamp="2026-12-01T12:57:41.015Z" hostname="mobile-chrome" tests="4" failures="0" skipped="0" time="18.504" errors="0">
+<testcase name="TS-09 Responsive layout › TC-RWD-01 no horizontal scroll at 360px on home and jobs @cross" classname="07-security-a11y-responsive.spec.ts" time="4.948">
+</testcase>
+<testcase name="TS-09 Responsive layout › TC-RWD-01 no horizontal scroll at 768px on home and jobs @cross" classname="07-security-a11y-responsive.spec.ts" time="4.393">
+</testcase>
+<testcase name="TS-09 Responsive layout › TC-RWD-01 no horizontal scroll at 1024px on home and jobs @cross" classname="07-security-a11y-responsive.spec.ts" time="4.301">
+</testcase>
+<testcase name="TS-09 Responsive layout › TC-RWD-01 no horizontal scroll at 1440px on home and jobs @cross" classname="07-security-a11y-responsive.spec.ts" time="4.862">
+</testcase>
+</testsuite>
+<testsuite name="01-smoke.spec.ts" timestamp="2026-12-01T12:57:41.015Z" hostname="mobile-safari" tests="6" failures="0" skipped="0" time="10.789" errors="0">
+<testcase name="TC-SMK-01 / loads with HTTP 200, title and content @cross" classname="01-smoke.spec.ts" time="2.871">
+<properties>
+<property name="perf" value="{&quot;ttfb&quot;:192,&quot;domContentLoaded&quot;:673,&quot;load&quot;:1006}">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-SMK-02 /jobs loads with HTTP 200, title and content @cross" classname="01-smoke.spec.ts" time="2.612">
+<properties>
+<property name="perf" value="{&quot;ttfb&quot;:111,&quot;domContentLoaded&quot;:461,&quot;load&quot;:589}">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-SMK-03 /explore loads with HTTP 200, title and content @cross" classname="01-smoke.spec.ts" time="1.303">
+<properties>
+<property name="perf" value="{&quot;ttfb&quot;:36,&quot;domContentLoaded&quot;:205,&quot;load&quot;:209}">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-SMK-04 /explore/internships loads with HTTP 200, title and content @cross" classname="01-smoke.spec.ts" time="1.318">
+<properties>
+<property name="perf" value="{&quot;ttfb&quot;:137,&quot;domContentLoaded&quot;:258,&quot;load&quot;:261}">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-SMK-05 /explore/full-time-jobs loads with HTTP 200, title and content @cross" classname="01-smoke.spec.ts" time="1.136">
+<properties>
+<property name="perf" value="{&quot;ttfb&quot;:35,&quot;domContentLoaded&quot;:162,&quot;load&quot;:166}">
+</property>
+</properties>
+</testcase>
+<testcase name="TC-SMK-06 job feed API returns jobs and the UI renders them @cross" classname="01-smoke.spec.ts" time="1.549">
+</testcase>
+</testsuite>
+<testsuite name="02-navigation.spec.ts" timestamp="2026-12-01T12:57:41.015Z" hostname="mobile-safari" tests="4" failures="0" skipped="0" time="8.279" errors="0">
+<testcase name="TS-02 Navigation &amp; routing › TC-NAV-01 header &quot;Jobs&quot; navigates to /jobs @cross" classname="02-navigation.spec.ts" time="4.027">
+</testcase>
+<testcase name="TS-02 Navigation &amp; routing › TC-NAV-03 &quot;Join Waitlist&quot; (College) opens the coming-soon page in-app @cross" classname="02-navigation.spec.ts" time="2.986">
+</testcase>
+<testcase name="TS-02 Navigation &amp; routing › TC-NAV-04 deep link / refresh of /coming-soon/college should render the page (not HTTP 404) @cross" classname="02-navigation.spec.ts" time="0.544">
+<properties>
+<property name="issue" value="BUG-001: client-side routes return HTTP 404 on direct load/refresh">
+</property>
+<property name="fail" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\02-navigation-TS-02-Naviga-03ea4-the-page-not-HTTP-404-cross-mobile-safari\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="TS-02 Navigation &amp; routing › TC-NAV-04 deep link / refresh of /coming-soon/company should render the page (not HTTP 404) @cross" classname="02-navigation.spec.ts" time="0.722">
+<properties>
+<property name="issue" value="BUG-001: client-side routes return HTTP 404 on direct load/refresh">
+</property>
+<property name="fail" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\02-navigation-TS-02-Naviga-fb449-the-page-not-HTTP-404-cross-mobile-safari\error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="03-signin.spec.ts" timestamp="2026-12-01T12:57:41.015Z" hostname="mobile-safari" tests="1" failures="0" skipped="0" time="4.588" errors="0">
+<testcase name="TS-03 Sign-in &amp; session › TC-AUTH-01 Sign In button disabled while fields are empty @cross" classname="03-signin.spec.ts" time="4.588">
+</testcase>
+</testsuite>
+<testsuite name="07-security-a11y-responsive.spec.ts" timestamp="2026-12-01T12:57:41.015Z" hostname="mobile-safari" tests="4" failures="0" skipped="0" time="26.164" errors="0">
+<testcase name="TS-09 Responsive layout › TC-RWD-01 no horizontal scroll at 360px on home and jobs @cross" classname="07-security-a11y-responsive.spec.ts" time="5.393">
+</testcase>
+<testcase name="TS-09 Responsive layout › TC-RWD-01 no horizontal scroll at 768px on home and jobs @cross" classname="07-security-a11y-responsive.spec.ts" time="6.226">
+</testcase>
+<testcase name="TS-09 Responsive layout › TC-RWD-01 no horizontal scroll at 1024px on home and jobs @cross" classname="07-security-a11y-responsive.spec.ts" time="6.508">
+</testcase>
+<testcase name="TS-09 Responsive layout › TC-RWD-01 no horizontal scroll at 1440px on home and jobs @cross" classname="07-security-a11y-responsive.spec.ts" time="8.037">
+</testcase>
+</testsuite>
+</testsuites>

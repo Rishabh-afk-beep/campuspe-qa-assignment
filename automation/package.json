@@ -1,0 +1,28 @@
+{
+  "name": "campuspe-qa-automation",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:cross": "playwright test --grep @cross",
+    "test:ai": "cross-env RUN_AI=1 playwright test --project=chromium tests/08-content-ux-ai.spec.ts",
+    "report": "playwright show-report reports/html",
+    "verify": "node scripts/verify-results.mjs",
+    "evidence": "node scripts/capture-evidence.mjs",
+    "typecheck": "tsc -p ."
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "Playwright test suite for CampusPe preprod (QA internship assignment)",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "cross-env": "^10.1.0",
+    "dotenv": "^18.0.10",
+    "exceljs": "^4.4.0",
+    "marked": "^18.4.0",
+    "typescript": "^7.0.2"
+  },
+  "private": true
+}

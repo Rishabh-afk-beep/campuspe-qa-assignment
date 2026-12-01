@@ -1,0 +1,65 @@
+[
+  {
+    "file": "frontend_react_fresher.pdf",
+    "name": "Aarav Test Candidate",
+    "email": "aarav.qa@example.com",
+    "city": "Bengaluru, Karnataka",
+    "summary": "Final-year B.Tech Computer Science student seeking a Frontend Developer internship. Strong in React and TypeScript.",
+    "skills": [
+      "React",
+      "TypeScript",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "Tailwind CSS",
+      "Redux",
+      "Git",
+      "REST APIs",
+      "Jest"
+    ],
+    "exp": [
+      "Frontend Intern (synthetic) — built React dashboards with TypeScript and Tailwind, 3 months."
+    ],
+    "edu": "B.Tech Computer Science, 2027 (expected) — CGPA 8.4"
+  },
+  {
+    "file": "data_analyst_fresher.pdf",
+    "name": "Diya Test Candidate",
+    "email": "diya.qa@example.com",
+    "city": "Pune, Maharashtra",
+    "summary": "Statistics graduate looking for an entry-level Data Analyst role.",
+    "skills": [
+      "SQL",
+      "Python",
+      "Pandas",
+      "Excel",
+      "Power BI",
+      "Tableau",
+      "Statistics",
+      "Data Visualization"
+    ],
+    "exp": [
+      "Analytics Intern (synthetic) — SQL reporting and Power BI dashboards for sales data, 6 months."
+    ],
+    "edu": "B.Sc Statistics, 2026"
+  },
+  {
+    "file": "mechanical_diploma.pdf",
+    "name": "Kabir Test Candidate",
+    "email": "kabir.qa@example.com",
+    "city": "Chennai, Tamil Nadu",
+    "summary": "Diploma in Mechanical Engineering seeking a trainee/apprentice role in manufacturing.",
+    "skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "CNC Machining",
+      "Quality Inspection",
+      "Lean Manufacturing",
+      "GD&T"
+    ],
+    "exp": [
+      "Shop-floor trainee (synthetic) — CNC operations and quality checks, 4 months."
+    ],
+    "edu": "Diploma in Mechanical Engineering, 2026"
+  }
+]

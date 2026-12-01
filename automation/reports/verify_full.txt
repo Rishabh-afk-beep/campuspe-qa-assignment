@@ -1,0 +1,133 @@
+TOTAL 142 | PASS 113 | KNOWN-BUG 29 | FAIL 0 | SKIPPED 0 | UNEXPECTED-PASS 0 | RE-RUN 6
+
+[firefox] PASS (re-run) :: TC-NAV-01 header "Jobs" navigates to /jobs @cross
+   note  : same test re-run; first run: FAIL — Tearing down "context" exceeded the test timeout of 60000ms.
+
+[chromium] KNOWN-BUG (failed as expected) :: TC-NAV-04 deep link / refresh of /coming-soon/college should render the page (not HTTP 404) @cross
+   issue : BUG-001: client-side routes return HTTP 404 on direct load/refresh
+   reason: Error: expect(received).toBe(expected) // Object.is equality / Expected: 200 / Received: undefined
+
+[firefox] KNOWN-BUG (failed as expected) :: TC-NAV-04 deep link / refresh of /coming-soon/college should render the page (not HTTP 404) @cross
+   issue : BUG-001: client-side routes return HTTP 404 on direct load/refresh
+   reason: Error: expect(received).toBe(expected) // Object.is equality / Expected: 200 / Received: 404
+
+[webkit] KNOWN-BUG (failed as expected) :: TC-NAV-04 deep link / refresh of /coming-soon/college should render the page (not HTTP 404) @cross
+   issue : BUG-001: client-side routes return HTTP 404 on direct load/refresh
+   reason: Error: expect(received).toBe(expected) // Object.is equality / Expected: 200 / Received: 404
+
+[mobile-chrome] KNOWN-BUG (failed as expected) :: TC-NAV-04 deep link / refresh of /coming-soon/college should render the page (not HTTP 404) @cross
+   issue : BUG-001: client-side routes return HTTP 404 on direct load/refresh
+   reason: Error: expect(received).toBe(expected) // Object.is equality / Expected: 200 / Received: undefined
+
+[mobile-safari] KNOWN-BUG (failed as expected) :: TC-NAV-04 deep link / refresh of /coming-soon/college should render the page (not HTTP 404) @cross
+   issue : BUG-001: client-side routes return HTTP 404 on direct load/refresh
+   reason: Error: expect(received).toBe(expected) // Object.is equality / Expected: 200 / Received: 404
+
+[chromium] KNOWN-BUG (failed as expected) :: TC-NAV-04 deep link / refresh of /coming-soon/company should render the page (not HTTP 404) @cross
+   issue : BUG-001: client-side routes return HTTP 404 on direct load/refresh
+   reason: Error: expect(received).toBe(expected) // Object.is equality / Expected: 200 / Received: undefined
+
+[firefox] KNOWN-BUG (failed as expected) :: TC-NAV-04 deep link / refresh of /coming-soon/company should render the page (not HTTP 404) @cross
+   issue : BUG-001: client-side routes return HTTP 404 on direct load/refresh
+   reason: Error: expect(received).toBe(expected) // Object.is equality / Expected: 200 / Received: 404
+
+[webkit] KNOWN-BUG (failed as expected) :: TC-NAV-04 deep link / refresh of /coming-soon/company should render the page (not HTTP 404) @cross
+   issue : BUG-001: client-side routes return HTTP 404 on direct load/refresh
+   reason: Error: expect(received).toBe(expected) // Object.is equality / Expected: 200 / Received: 404
+
+[mobile-chrome] KNOWN-BUG (failed as expected) :: TC-NAV-04 deep link / refresh of /coming-soon/company should render the page (not HTTP 404) @cross
+   issue : BUG-001: client-side routes return HTTP 404 on direct load/refresh
+   reason: Error: expect(received).toBe(expected) // Object.is equality / Expected: 200 / Received: undefined
+
+[mobile-safari] KNOWN-BUG (failed as expected) :: TC-NAV-04 deep link / refresh of /coming-soon/company should render the page (not HTTP 404) @cross
+   issue : BUG-001: client-side routes return HTTP 404 on direct load/refresh
+   reason: Error: expect(received).toBe(expected) // Object.is equality / Expected: 200 / Received: 404
+
+[chromium] KNOWN-BUG (failed as expected) :: TC-NAV-05 refreshing the waitlist page after in-app navigation keeps the user on the page
+   issue : BUG-001
+   reason: Error: expect(received).toBe(expected) // Object.is equality / Expected: 200 / Received: undefined
+
+[chromium] KNOWN-BUG (failed as expected) :: TC-NAV-06 unknown URL shows a branded 404 page with a way back home
+   issue : BUG-001 (no custom 404 page; browser default error shown)
+   reason: Error: expect(received).toBe(expected) // Object.is equality / Expected: 404 / Received: undefined
+
+[chromium] KNOWN-BUG (failed as expected) :: TC-AUTH-05 "Remember me" should be opt-in (unchecked by default)
+   issue : BUG-006: Remember me pre-checked
+   reason: Error: expect(locator).not.toBeChecked() failed / Locator:  getByLabel('Remember me') / Expected: not checked
+
+[chromium] KNOWN-BUG (failed as expected) :: TC-AUTH-07 modal heading has no stray space before "!"
+   issue : BUG-007: "Welcome Back !" typo
+   reason: Error: expect(locator).toHaveText(expected) failed / Locator: getByText(/Welcome\s*Back/).first() / Expected pattern: /Welcome Back!/
+
+[chromium] PASS (re-run) :: TC-AUTH-11 session persists across reload; session cookie is HttpOnly + Secure
+   note  : test corrected after main run; first run: PASS
+
+[chromium] KNOWN-BUG (failed as expected) :: TC-JOB-05 filters applied by the AI query are visible in the filter bar
+   issue : BUG-003: AI-applied filters invisible in UI
+   reason: Error: expect(received).toMatch(expected) / Expected pattern: /Bengaluru|Bangalore/i / Received string:  ""
+
+[chromium] KNOWN-BUG (failed as expected) :: TC-JOB-11 after reload, hidden AI query parameters are not silently applied to new filter clicks
+   issue : BUG-003 (part B): hidden AI filters persist after reload
+   reason: Error: no hidden AI params after reload / expect(received).not.toMatch(expected) / Expected pattern: not /similar=|prefLocation=/
+
+[chromium] KNOWN-BUG (failed as expected) :: TC-JOB-08 internship count is consistent between /explore/internships and the Internship filter
+   issue : BUG-010: /explore/internships shows 32 openings, Internship filter shows 35
+   reason: Error: expect(received).toBe(expected) // Object.is equality / Expected: 32 / Received: 34
+
+[chromium] PASS (re-run) :: TC-JOB-09 guest "Auto Apply" prompts sign-up and does not submit an application
+   note  : same test re-run; first run: SKIPPED — Rate limited (429) on auth/me — re-run after the 15-minute window
+
+[chromium] PASS (re-run) :: TC-API-01 GET /auth/me as guest → 200 {data:{user:null}}
+   note  : same test re-run; first run: SKIPPED — Rate limited (429) on auth/me — re-run after the 15-minute window
+
+[chromium] KNOWN-BUG (failed as expected) :: TC-API-07 validation error message is relevant to the jobs endpoint
+   issue : BUG-002: "Could not save LinkedIn setup" on jobs endpoint
+   reason: Error: expect(received).not.toMatch(expected) / Expected pattern: not /LinkedIn/i / Received string:      "Could not save LinkedIn setup. Please check: limit."
+
+[chromium] PASS (re-run) :: TC-API-11 POST /auth/login with missing fields → 400 validation (not 500)
+   note  : same test re-run; first run: SKIPPED — Rate limited (429) on auth/login — re-run after the 15-minute window
+
+[chromium] KNOWN-BUG (failed as expected) :: TC-SEC-03 auth/me (user identity) response should not be cacheable
+   issue : BUG-012: no Cache-Control on /api/auth/me
+   reason: Error: expect(received).toMatch(expected) / Expected pattern: /no-store|private/ / Received string:  ""
+
+[chromium] KNOWN-BUG (failed as expected) :: TC-CNT-01 homepage statistics are consistent with each other and with live data
+   issue : BUG-004: contradictory platform statistics
+   reason: Error: students claim vs verified profiles claim / expect(received).toBe(expected) // Object.is equality / Expected: 250000
+
+[chromium] KNOWN-BUG (failed as expected) :: TC-CNT-02 job locations use consistent capitalisation
+   issue : BUG-009: lowercase city names e.g. "bengaluru, India"
+   reason: Error: expect(received).toEqual(expected) // deep equality / - Expected  - 1 / + Received  + 4
+
+[chromium] KNOWN-BUG (failed as expected) :: TC-CNT-03 job titles / skills are clean (no timestamps, no double spaces)
+   issue : BUG-011: data-quality issues in ingested job titles
+   reason: Error: expect(received).toEqual(expected) // deep equality / - Expected  - 1 / + Received  + 4
+
+[chromium] KNOWN-BUG (failed as expected) :: TC-UX-01 "Find Candidates Now" shows an in-app result/confirmation (UI promises "ranked shortlists instantly")
+   issue : BUG-008: CTA only opens a mailto: draft, no in-app feedback
+   reason: Error: in-app feedback after click / expect(received).toBeTruthy() / Received: false
+
+[chromium] KNOWN-BUG (failed as expected) :: TC-UX-02 "Find Candidates Now" is disabled while the JD is empty
+   issue : BUG-008
+   reason: Error: expect(locator).toBeDisabled() failed / Locator:  locator('button').filter({ hasText: 'Find Candidates Now' }) / Expected: disabled
+
+[chromium] KNOWN-BUG (failed as expected) :: TC-A11Y-03 aria-hidden regions contain no keyboard-focusable elements
+   issue : BUG-014: inactive carousel slide aria-hidden but its controls stay focusable
+   reason: Error: expect(received).toEqual(expected) // deep equality / - Expected  -  1 / + Received  + 11
+
+[chromium] KNOWN-BUG (failed as expected) :: TC-CNT-04 footer links lead somewhere (no "#" placeholders for policies/company pages)
+   issue : BUG-016: footer placeholder links incl. Grievance Redressal / Refund policy
+   reason: Error: expect(received).toEqual(expected) // deep equality / - Expected  -  1 / + Received  + 15
+
+[chromium] KNOWN-BUG (failed as expected) :: TC-CNT-06 sign-up "Terms of Service" is a link to the terms the user must agree to
+   issue : BUG-020: Terms of Service is plain text, not a link
+   reason: Error: Terms of Service is a link / expect(received).toBe(expected) // Object.is equality / Expected: true
+
+[chromium] KNOWN-BUG (failed as expected) :: TC-AI-01 synthetic React-fresher resume: skills extracted and matches are relevant
+   issue : BUG-017: irrelevant matches for React fresher
+   reason: Error: at least one engineering match / expect(received).toBeTruthy() / Received: false
+
+[chromium] KNOWN-BUG (failed as expected) (re-run) :: TC-AUTH-15 session token is not readable by JavaScript (localStorage/sessionStorage)
+   issue : BUG-021: session token copied into localStorage (bypasses HttpOnly)
+   reason: Error: session token present in JS-readable storage / expect(received).toEqual(expected) // deep equality / - Expected  - 1
+   note  : new test added after main run

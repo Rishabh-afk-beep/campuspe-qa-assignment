@@ -1,0 +1,340 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "e:\\campusPe\\automation\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--project=chromium",
+      "-g",
+      "TC-AUTH-1[15]",
+      "--reporter=json"
+    ],
+    "configFile": "e:\\campusPe\\automation\\playwright.config.ts",
+    "rootDir": "e:/campusPe/automation/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "e:/campusPe/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "e:/campusPe/automation/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "e:/campusPe/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "e:/campusPe/automation/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "e:/campusPe/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "e:/campusPe/automation/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "e:/campusPe/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "mobile-chrome",
+        "name": "mobile-chrome",
+        "testDir": "e:/campusPe/automation/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "e:/campusPe/automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "mobile-safari",
+        "name": "mobile-safari",
+        "testDir": "e:/campusPe/automation/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "e:\\campusPe\\automation\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "e:\\campusPe\\automation\\tests",
+        "snapshotDir": "e:\\campusPe\\automation\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "https://preprod-5927.campuspe.com",
+          "headless": false,
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "video": "retain-on-failure",
+          "actionTimeout": 15000,
+          "navigationTimeout": 45000,
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "03-signin.spec.ts",
+      "file": "03-signin.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TS-03b Authenticated session (needs CP_EMAIL / CP_PASSWORD in .env)",
+          "file": "03-signin.spec.ts",
+          "line": 59,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-AUTH-11 session persists across reload; session cookie is HttpOnly + Secure",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "cookie",
+                      "description": "campuspe_session HttpOnly=true Secure=true SameSite=None expires=2026-12-31"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5501,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T17:49:27.234Z",
+                      "annotations": [
+                        {
+                          "type": "cookie",
+                          "description": "campuspe_session HttpOnly=true Secure=true SameSite=None expires=2026-12-31"
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "89070fa9ce6145a8c8a4-e6758ecdcf6c1ed33f13",
+              "file": "03-signin.spec.ts",
+              "line": 76,
+              "column": 3
+            },
+            {
+              "title": "TC-AUTH-15 session token is not readable by JavaScript (localStorage/sessionStorage)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "issue",
+                      "description": "BUG-021: session token copied into localStorage (bypasses HttpOnly)"
+                    },
+                    {
+                      "type": "fail",
+                      "location": {
+                        "file": "e:\\campusPe\\automation\\tests\\03-signin.spec.ts",
+                        "line": 93,
+                        "column": 10
+                      }
+                    },
+                    {
+                      "type": "data",
+                      "description": "[\"localStorage.campuspe_session_token\"]"
+                    }
+                  ],
+                  "expectedStatus": "failed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 4665,
+                      "error": {
+                        "message": "Error: session token present in JS-readable storage\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"localStorage.campuspe_session_token\",\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: session token present in JS-readable storage\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"localStorage.campuspe_session_token\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at e:\\campusPe\\automation\\tests\\03-signin.spec.ts:108:71",
+                        "location": {
+                          "file": "e:\\campusPe\\automation\\tests\\03-signin.spec.ts",
+                          "column": 71,
+                          "line": 108
+                        },
+                        "snippet": " \u001b[90m 106 |\u001b[39m     }\u001b[33m,\u001b[39m session\u001b[33m!\u001b[39m\u001b[33m.\u001b[39mvalue)\u001b[33m;\u001b[39m\n \u001b[90m 107 |\u001b[39m     test\u001b[33m.\u001b[39minfo()\u001b[33m.\u001b[39mannotations\u001b[33m.\u001b[39mpush({ type\u001b[33m:\u001b[39m \u001b[32m'data'\u001b[39m\u001b[33m,\u001b[39m description\u001b[33m:\u001b[39m \u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify(exposedIn) })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 108 |\u001b[39m     expect(exposedIn\u001b[33m,\u001b[39m \u001b[32m'session token present in JS-readable storage'\u001b[39m)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 109 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 110 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 111 |\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "e:\\campusPe\\automation\\tests\\03-signin.spec.ts",
+                            "column": 71,
+                            "line": 108
+                          },
+                          "message": "Error: session token present in JS-readable storage\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"localStorage.campuspe_session_token\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  106 |     }, session!.value);\n  107 |     test.info().annotations.push({ type: 'data', description: JSON.stringify(exposedIn) });\n> 108 |     expect(exposedIn, 'session token present in JS-readable storage').toEqual([]);\n      |                                                                       ^\n  109 |   });\n  110 | });\n  111 |\n    at e:\\campusPe\\automation\\tests\\03-signin.spec.ts:108:71"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-01T17:49:32.935Z",
+                      "annotations": [
+                        {
+                          "type": "issue",
+                          "description": "BUG-021: session token copied into localStorage (bypasses HttpOnly)"
+                        },
+                        {
+                          "type": "fail",
+                          "location": {
+                            "file": "e:\\campusPe\\automation\\tests\\03-signin.spec.ts",
+                            "line": 93,
+                            "column": 10
+                          }
+                        },
+                        {
+                          "type": "data",
+                          "description": "[\"localStorage.campuspe_session_token\"]"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "e:\\campusPe\\automation\\test-results\\03-signin-TS-03b-Authentic-14a90-ocalStorage-sessionStorage--chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "e:\\campusPe\\automation\\tests\\03-signin.spec.ts",
+                        "column": 71,
+                        "line": 108
+                      }
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "89070fa9ce6145a8c8a4-dfc6df631221e115eb1c",
+              "file": "03-signin.spec.ts",
+              "line": 91,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-01T17:49:26.718Z",
+    "duration": 11165.332,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,116 @@
+[
+  {
+    "resume": "frontend_react_fresher.pdf",
+    "request": "POST https://api-preprod.campuspe.com/api/jobs/live/resume",
+    "response": {
+      "data": {
+        "token": "93e0cc57-b0e1-4ae4-90c5-2f432b656123",
+        "leadId": "c41ed82a-e545-4ea7-a869-0207e6eb9c87",
+        "skills": [
+          "react",
+          "typescript",
+          "javascript",
+          "html",
+          "css",
+          "tailwind",
+          "redux",
+          "git",
+          "rest api",
+          "jest"
+        ],
+        "years": 0,
+        "strongMatches": 1,
+        "jobsScored": 4343
+      }
+    }
+  },
+  {
+    "resume": "frontend_react_fresher.pdf",
+    "request": "GET https://api-preprod.campuspe.com/api/jobs/live?country=india&sort=match&limit=20&resume=<token>&offset=0",
+    "response": {
+      "matches": [
+        {
+          "title": "Junior QA Analyst",
+          "company": "Decisions",
+          "location": "Mumbai, Maharashtra, India",
+          "match": 77
+        }
+      ]
+    }
+  },
+  {
+    "resume": "data_analyst_fresher.pdf",
+    "request": "POST https://api-preprod.campuspe.com/api/jobs/live/resume",
+    "response": {
+      "data": {
+        "token": "640052bd-0fdb-48b9-8f6d-7b1690ddc785",
+        "leadId": "a1124476-7eb6-492d-a7e7-3a7b461e247b",
+        "skills": [
+          "sql",
+          "python",
+          "pandas",
+          "excel",
+          "power bi",
+          "tableau",
+          "statistics",
+          "data analysis"
+        ],
+        "years": 0,
+        "strongMatches": 1,
+        "jobsScored": 4343
+      }
+    }
+  },
+  {
+    "resume": "data_analyst_fresher.pdf",
+    "request": "GET https://api-preprod.campuspe.com/api/jobs/live?country=india&sort=match&limit=20&resume=<token>&offset=0",
+    "response": {
+      "matches": [
+        {
+          "title": "Junior QA Analyst",
+          "company": "Decisions",
+          "location": "Mumbai, Maharashtra, India",
+          "match": 80
+        }
+      ]
+    }
+  },
+  {
+    "resume": "mechanical_diploma.pdf",
+    "request": "POST https://api-preprod.campuspe.com/api/jobs/live/resume",
+    "response": {
+      "data": {
+        "token": "dca2d08f-2c22-4305-b1de-7c0177636567",
+        "leadId": "e0c70a09-c822-49b7-9a79-0b2e74ca90dd",
+        "skills": [
+          "autocad",
+          "solidworks",
+          "gd&t"
+        ],
+        "years": 0,
+        "strongMatches": 2,
+        "jobsScored": 4343
+      }
+    }
+  },
+  {
+    "resume": "mechanical_diploma.pdf",
+    "request": "GET https://api-preprod.campuspe.com/api/jobs/live?country=india&sort=match&limit=20&resume=<token>&offset=0",
+    "response": {
+      "matches": [
+        {
+          "title": "Diploma Engineer Trainee - Mechanical",
+          "company": "Vertiv Group Corp.",
+          "location": "Ambernath, India",
+          "match": 79
+        },
+        {
+          "title": "Junior QA Analyst",
+          "company": "Decisions",
+          "location": "Mumbai, Maharashtra, India",
+          "match": 78
+        }
+      ]
+    }
+  }
+]

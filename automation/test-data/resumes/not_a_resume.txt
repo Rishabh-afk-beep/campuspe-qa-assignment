@@ -1,0 +1,1 @@
+plain text file — should be rejected (only .pdf/.docx accepted)

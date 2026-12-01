@@ -1,0 +1,10 @@
+{
+  "strict-transport-security": "max-age=31536000",
+  "content-security-policy": "frame-ancestors 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me https://api.whatsapp.com",
+  "x-frame-options": "DENY",
+  "x-content-type-options": "nosniff",
+  "referrer-policy": "strict-origin-when-cross-origin",
+  "permissions-policy": "camera=(), geolocation=(), payment=(), usb=(), microphone=(self)",
+  "server": "AmazonS3",
+  "x-powered-by": "(missing)"
+}

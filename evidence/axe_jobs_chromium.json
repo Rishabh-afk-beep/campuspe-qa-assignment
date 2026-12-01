@@ -1,0 +1,463 @@
+[
+  {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+    "nodes": [
+      {
+        "target": "._navLinkActive_s7qsr_68",
+        "html": "<button type=\"button\" class=\"_navLink_s7qsr_55 _navLinkActive_s7qsr_68\" aria-current=\"page\">Jobs</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.85 (foreground color: #007ffc, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "._signUp_s7qsr_111",
+        "html": "<button type=\"button\" class=\"_signUp_s7qsr_111\">Sign Up</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.85 (foreground color: #ffffff, background color: #007ffc, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "aside > p",
+        "html": "<p>Discover</p>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.56 (foreground color: #94a3b8, background color: #ffffff, font size: 8.3pt (11px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "a[href$=\"#jobs\"]",
+        "html": "<a class=\"on\" href=\"#jobs\">",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.75 (foreground color: #0284c7, background color: #eef6ff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": ".lf-chips > .on[type=\"button\"]",
+        "html": "<button type=\"button\" class=\"on\">All Types</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.02 (foreground color: #ffffff, background color: #0098ff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": ".lf-region > .on[type=\"button\"]",
+        "html": "<button type=\"button\" class=\"on\">India</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #0288f6, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": ".lf-banner > div > p",
+        "html": "<p>Get personalized job recommendations based on your skills.</p>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.97 (foreground color: #717d96, background color: #fafafe, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(1) > .lf-card-head > .lf-card-title > h2 > .lf-type",
+        "html": "<span class=\"lf-type\">Full-Time</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.59 (foreground color: #53b300, background color: #f5ffe4, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(1) > .lf-card-head > .lf-card-title > .lf-sub > span:nth-child(5)",
+        "html": "<span>Posted 1d ago</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(1) > .lf-card-head > .muted.lf-salary",
+        "html": "<span class=\"lf-salary muted\">Salary not disclosed</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(1) > .lf-card-foot > .lf-actions > .soft.lf-btn[type=\"button\"]",
+        "html": "<button type=\"button\" class=\"lf-btn soft\">View Details</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.75 (foreground color: #0098ff, background color: #eaf6ff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(2) > .lf-card-head > .lf-card-title > h2 > .lf-type",
+        "html": "<span class=\"lf-type\">Full-Time</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.59 (foreground color: #53b300, background color: #f5ffe4, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(2) > .lf-card-head > .lf-card-title > .lf-sub > span:nth-child(6)",
+        "html": "<span>Posted 5h ago</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(2) > .lf-card-head > .muted.lf-salary",
+        "html": "<span class=\"lf-salary muted\">Salary not disclosed</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(2) > .lf-card-foot > .lf-actions > .soft.lf-btn[type=\"button\"]",
+        "html": "<button type=\"button\" class=\"lf-btn soft\">View Details</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.75 (foreground color: #0098ff, background color: #eaf6ff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(3) > .lf-card-head > .lf-card-title > h2 > .lf-type",
+        "html": "<span class=\"lf-type\">Full-Time</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.59 (foreground color: #53b300, background color: #f5ffe4, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(3) > .lf-card-head > .lf-card-title > .lf-sub > span:nth-child(6)",
+        "html": "<span>Posted 11d ago</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(3) > .lf-card-head > .muted.lf-salary",
+        "html": "<span class=\"lf-salary muted\">Salary not disclosed</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(3) > .lf-card-foot > .lf-actions > .soft.lf-btn[type=\"button\"]",
+        "html": "<button type=\"button\" class=\"lf-btn soft\">View Details</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.75 (foreground color: #0098ff, background color: #eaf6ff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(4) > .lf-card-head > .lf-card-title > h2 > .lf-type",
+        "html": "<span class=\"lf-type\">Freelance</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.59 (foreground color: #53b300, background color: #f5ffe4, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(4) > .lf-card-head > .lf-card-title > .lf-sub > span:nth-child(5)",
+        "html": "<span>Posted 9h ago</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(4) > .lf-card-head > strong",
+        "html": "<strong class=\"lf-salary\">$30–250 USD</strong>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.68 (foreground color: #53b300, background color: #ffffff, font size: 15.0pt (20px), font weight: bold). Expected contrast ratio of 3:1"
+      },
+      {
+        "target": "li:nth-child(4) > .lf-card-foot > .lf-actions > .soft.lf-btn[type=\"button\"]",
+        "html": "<button type=\"button\" class=\"lf-btn soft\">View Details</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.75 (foreground color: #0098ff, background color: #eaf6ff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(5) > .lf-card-head > .lf-card-title > h2 > .lf-type",
+        "html": "<span class=\"lf-type\">Full-Time</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.59 (foreground color: #53b300, background color: #f5ffe4, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(5) > .lf-card-head > .lf-card-title > .lf-sub > span:nth-child(6)",
+        "html": "<span>Posted 12d ago</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(5) > .lf-card-head > .muted.lf-salary",
+        "html": "<span class=\"lf-salary muted\">Salary not disclosed</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(5) > .lf-card-foot > .lf-actions > .soft.lf-btn[type=\"button\"]",
+        "html": "<button type=\"button\" class=\"lf-btn soft\">View Details</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.75 (foreground color: #0098ff, background color: #eaf6ff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(6) > .lf-card-head > .lf-card-title > h2 > .lf-type",
+        "html": "<span class=\"lf-type\">Full-Time</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.59 (foreground color: #53b300, background color: #f5ffe4, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(6) > .lf-card-head > .lf-card-title > .lf-sub > span:nth-child(6)",
+        "html": "<span>Posted 1d ago</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(6) > .lf-card-head > .muted.lf-salary",
+        "html": "<span class=\"lf-salary muted\">Salary not disclosed</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(6) > .lf-card-foot > .lf-actions > .soft.lf-btn[type=\"button\"]",
+        "html": "<button type=\"button\" class=\"lf-btn soft\">View Details</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.75 (foreground color: #0098ff, background color: #eaf6ff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(7) > .lf-card-head > .lf-card-title > h2 > .lf-type",
+        "html": "<span class=\"lf-type\">Full-Time</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.59 (foreground color: #53b300, background color: #f5ffe4, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(7) > .lf-card-head > .lf-card-title > .lf-sub > span:nth-child(6)",
+        "html": "<span>Posted 13d ago</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(7) > .lf-card-head > .muted.lf-salary",
+        "html": "<span class=\"lf-salary muted\">Salary not disclosed</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(7) > .lf-card-foot > .lf-actions > .soft.lf-btn[type=\"button\"]",
+        "html": "<button type=\"button\" class=\"lf-btn soft\">View Details</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.75 (foreground color: #0098ff, background color: #eaf6ff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(8) > .lf-card-head > .lf-card-title > h2 > .lf-type",
+        "html": "<span class=\"lf-type\">Full-Time</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.59 (foreground color: #53b300, background color: #f5ffe4, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(8) > .lf-card-head > .lf-card-title > .lf-sub > span:nth-child(6)",
+        "html": "<span>Posted 5d ago</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(8) > .lf-card-head > .muted.lf-salary",
+        "html": "<span class=\"lf-salary muted\">Salary not disclosed</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(8) > .lf-card-foot > .lf-actions > .soft.lf-btn[type=\"button\"]",
+        "html": "<button type=\"button\" class=\"lf-btn soft\">View Details</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.75 (foreground color: #0098ff, background color: #eaf6ff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(9) > .lf-card-head > .lf-card-title > h2 > .lf-type",
+        "html": "<span class=\"lf-type\">Full-Time</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.59 (foreground color: #53b300, background color: #f5ffe4, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(9) > .lf-card-head > .lf-card-title > .lf-sub > span:nth-child(5)",
+        "html": "<span>Posted 8d ago</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(9) > .lf-card-head > .muted.lf-salary",
+        "html": "<span class=\"lf-salary muted\">Salary not disclosed</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(9) > .lf-card-foot > .lf-actions > .soft.lf-btn[type=\"button\"]",
+        "html": "<button type=\"button\" class=\"lf-btn soft\">View Details</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.75 (foreground color: #0098ff, background color: #eaf6ff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(10) > .lf-card-head > .lf-card-title > h2 > .lf-type",
+        "html": "<span class=\"lf-type\">Internship</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.59 (foreground color: #53b300, background color: #f5ffe4, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(10) > .lf-card-head > .lf-card-title > .lf-sub > span:nth-child(5)",
+        "html": "<span>Posted 5d ago</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(10) > .lf-card-head > .muted.lf-salary",
+        "html": "<span class=\"lf-salary muted\">Salary not disclosed</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(10) > .lf-card-foot > .lf-actions > .soft.lf-btn[type=\"button\"]",
+        "html": "<button type=\"button\" class=\"lf-btn soft\">View Details</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.75 (foreground color: #0098ff, background color: #eaf6ff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(11) > .lf-card-head > .lf-card-title > h2 > .lf-type",
+        "html": "<span class=\"lf-type\">Freelance</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.59 (foreground color: #53b300, background color: #f5ffe4, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(11) > .lf-card-head > .lf-card-title > .lf-sub > span:nth-child(5)",
+        "html": "<span>Posted 5h ago</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(11) > .lf-card-head > strong",
+        "html": "<strong class=\"lf-salary\">$30–250 USD</strong>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.68 (foreground color: #53b300, background color: #ffffff, font size: 15.0pt (20px), font weight: bold). Expected contrast ratio of 3:1"
+      },
+      {
+        "target": "li:nth-child(11) > .lf-card-foot > .lf-actions > .soft.lf-btn[type=\"button\"]",
+        "html": "<button type=\"button\" class=\"lf-btn soft\">View Details</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.75 (foreground color: #0098ff, background color: #eaf6ff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(12) > .lf-card-head > .lf-card-title > h2 > .lf-type",
+        "html": "<span class=\"lf-type\">Full-Time</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.59 (foreground color: #53b300, background color: #f5ffe4, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(12) > .lf-card-head > .lf-card-title > .lf-sub > span:nth-child(6)",
+        "html": "<span>Posted 27d ago</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(12) > .lf-card-head > .muted.lf-salary",
+        "html": "<span class=\"lf-salary muted\">Salary not disclosed</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(12) > .lf-card-foot > .lf-actions > .soft.lf-btn[type=\"button\"]",
+        "html": "<button type=\"button\" class=\"lf-btn soft\">View Details</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.75 (foreground color: #0098ff, background color: #eaf6ff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(13) > .lf-card-head > .lf-card-title > h2 > .lf-type",
+        "html": "<span class=\"lf-type\">Full-Time</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.59 (foreground color: #53b300, background color: #f5ffe4, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(13) > .lf-card-head > .lf-card-title > .lf-sub > span:nth-child(5)",
+        "html": "<span>Posted 5d ago</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(13) > .lf-card-head > .muted.lf-salary",
+        "html": "<span class=\"lf-salary muted\">Salary not disclosed</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(13) > .lf-card-foot > .lf-actions > .soft.lf-btn[type=\"button\"]",
+        "html": "<button type=\"button\" class=\"lf-btn soft\">View Details</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.75 (foreground color: #0098ff, background color: #eaf6ff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(14) > .lf-card-head > .lf-card-title > h2 > .lf-type",
+        "html": "<span class=\"lf-type\">Full-Time</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.59 (foreground color: #53b300, background color: #f5ffe4, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(14) > .lf-card-head > .lf-card-title > .lf-sub > span:nth-child(5)",
+        "html": "<span>Posted 6d ago</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(14) > .lf-card-head > .muted.lf-salary",
+        "html": "<span class=\"lf-salary muted\">Salary not disclosed</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(14) > .lf-card-foot > .lf-actions > .soft.lf-btn[type=\"button\"]",
+        "html": "<button type=\"button\" class=\"lf-btn soft\">View Details</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.75 (foreground color: #0098ff, background color: #eaf6ff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(15) > .lf-card-head > .lf-card-title > h2 > .lf-type",
+        "html": "<span class=\"lf-type\">Full-Time</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.59 (foreground color: #53b300, background color: #f5ffe4, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(15) > .lf-card-head > .lf-card-title > .lf-sub > span:nth-child(5)",
+        "html": "<span>Posted 11h ago</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(15) > .lf-card-head > .muted.lf-salary",
+        "html": "<span class=\"lf-salary muted\">Salary not disclosed</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(15) > .lf-card-foot > .lf-actions > .soft.lf-btn[type=\"button\"]",
+        "html": "<button type=\"button\" class=\"lf-btn soft\">View Details</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.75 (foreground color: #0098ff, background color: #eaf6ff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(16) > .lf-card-head > .lf-card-title > h2 > .lf-type",
+        "html": "<span class=\"lf-type\">Full-Time</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.59 (foreground color: #53b300, background color: #f5ffe4, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(16) > .lf-card-head > .lf-card-title > .lf-sub > span:nth-child(6)",
+        "html": "<span>Posted 1d ago</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(16) > .lf-card-head > .muted.lf-salary",
+        "html": "<span class=\"lf-salary muted\">Salary not disclosed</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(16) > .lf-card-foot > .lf-actions > .soft.lf-btn[type=\"button\"]",
+        "html": "<button type=\"button\" class=\"lf-btn soft\">View Details</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.75 (foreground color: #0098ff, background color: #eaf6ff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(17) > .lf-card-head > .lf-card-title > h2 > .lf-type",
+        "html": "<span class=\"lf-type\">Full-Time</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.59 (foreground color: #53b300, background color: #f5ffe4, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(17) > .lf-card-head > .lf-card-title > .lf-sub > span:nth-child(5)",
+        "html": "<span>Posted 6d ago</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(17) > .lf-card-head > .muted.lf-salary",
+        "html": "<span class=\"lf-salary muted\">Salary not disclosed</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(17) > .lf-card-foot > .lf-actions > .soft.lf-btn[type=\"button\"]",
+        "html": "<button type=\"button\" class=\"lf-btn soft\">View Details</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.75 (foreground color: #0098ff, background color: #eaf6ff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(18) > .lf-card-head > .lf-card-title > h2 > .lf-type",
+        "html": "<span class=\"lf-type\">Full-Time</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.59 (foreground color: #53b300, background color: #f5ffe4, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(18) > .lf-card-head > .lf-card-title > .lf-sub > span:nth-child(6)",
+        "html": "<span>Posted 13d ago</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(18) > .lf-card-head > .muted.lf-salary",
+        "html": "<span class=\"lf-salary muted\">Salary not disclosed</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(18) > .lf-card-foot > .lf-actions > .soft.lf-btn[type=\"button\"]",
+        "html": "<button type=\"button\" class=\"lf-btn soft\">View Details</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.75 (foreground color: #0098ff, background color: #eaf6ff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(19) > .lf-card-head > .lf-card-title > h2 > .lf-type",
+        "html": "<span class=\"lf-type\">Full-Time</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.59 (foreground color: #53b300, background color: #f5ffe4, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(19) > .lf-card-head > .lf-card-title > .lf-sub > span:nth-child(5)",
+        "html": "<span>Posted 13d ago</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(19) > .lf-card-head > .muted.lf-salary",
+        "html": "<span class=\"lf-salary muted\">Salary not disclosed</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(19) > .lf-card-foot > .lf-actions > .soft.lf-btn[type=\"button\"]",
+        "html": "<button type=\"button\" class=\"lf-btn soft\">View Details</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.75 (foreground color: #0098ff, background color: #eaf6ff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(20) > .lf-card-head > .lf-card-title > h2 > .lf-type",
+        "html": "<span class=\"lf-type\">Full-Time</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.59 (foreground color: #53b300, background color: #f5ffe4, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(20) > .lf-card-head > .lf-card-title > .lf-sub > span:nth-child(5)",
+        "html": "<span>Posted 5d ago</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(20) > .lf-card-head > .muted.lf-salary",
+        "html": "<span class=\"lf-salary muted\">Salary not disclosed</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 4.48 (foreground color: #777587, background color: #ffffff, font size: 9.8pt (13px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "li:nth-child(20) > .lf-card-foot > .lf-actions > .soft.lf-btn[type=\"button\"]",
+        "html": "<button type=\"button\" class=\"lf-btn soft\">View Details</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.75 (foreground color: #0098ff, background color: #eaf6ff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": ".lf-more",
+        "html": "<button type=\"button\" class=\"lf-btn soft lf-more\">Load more jobs</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.75 (foreground color: #0098ff, background color: #eaf6ff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      }
+    ]
+  },
+  {
+    "id": "label-content-name-mismatch",
+    "impact": "serious",
+    "help": "Elements must have their visible text as part of their accessible name",
+    "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+    "nodes": [
+      {
+        "target": ".lf-wa-community-link",
+        "html": "<a class=\"lf-wa-community-link\" href=\"https://whatsapp.com/channel/0029Vb3nrrPDZ4LgsjRkiu3f\" aria-label=\"Join CampusPe WhatsApp alerts\">",
+        "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+      }
+    ]
+  }
+]

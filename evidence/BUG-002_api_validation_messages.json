@@ -1,0 +1,67 @@
+[
+  {
+    "request": "GET https://api-preprod.campuspe.com/api/jobs/live?country=india&sort=recommended&limit=20&offset=0",
+    "status": 200,
+    "response_body_first_220_chars": "{\"data\":{\"jobs\":[{\"id\":\"smartrecruiters:smartrecruiters:Bosch Group:744000163988459\",\"source\":\"smartrecruiters\",\"sourceName\":\"SmartRecruiters\",\"title\":\"Lead Process Platform Architect\",\"company\":\"Bosch Group\",\"location\":"
+  },
+  {
+    "request": "GET https://api-preprod.campuspe.com/api/jobs/live?country=india&sort=recommended&limit=0&offset=0",
+    "status": 400,
+    "response_body_first_220_chars": "{\"error\":{\"code\":\"VALIDATION_ERROR\",\"message\":\"Could not save LinkedIn setup. Please check: limit.\",\"details\":[{\"path\":[\"limit\"],\"message\":\"Too small: expected number to be >=1\"}]}}"
+  },
+  {
+    "request": "GET https://api-preprod.campuspe.com/api/jobs/live?country=india&sort=recommended&limit=-1&offset=0",
+    "status": 400,
+    "response_body_first_220_chars": "{\"error\":{\"code\":\"VALIDATION_ERROR\",\"message\":\"Could not save LinkedIn setup. Please check: limit.\",\"details\":[{\"path\":[\"limit\"],\"message\":\"Too small: expected number to be >=1\"}]}}"
+  },
+  {
+    "request": "GET https://api-preprod.campuspe.com/api/jobs/live?country=india&sort=recommended&limit=abc&offset=0",
+    "status": 400,
+    "response_body_first_220_chars": "{\"error\":{\"code\":\"VALIDATION_ERROR\",\"message\":\"Could not save LinkedIn setup. Please check: limit.\",\"details\":[{\"path\":[\"limit\"],\"message\":\"Invalid input: expected number, received NaN\"}]}}"
+  },
+  {
+    "request": "GET https://api-preprod.campuspe.com/api/jobs/live?country=india&sort=recommended&limit=5000&offset=0",
+    "status": 400,
+    "response_body_first_220_chars": "{\"error\":{\"code\":\"VALIDATION_ERROR\",\"message\":\"Could not save LinkedIn setup. Please check: limit.\",\"details\":[{\"path\":[\"limit\"],\"message\":\"Too big: expected number to be <=60\"}]}}"
+  },
+  {
+    "request": "GET https://api-preprod.campuspe.com/api/jobs/live?country=india&sort=recommended&limit=5&offset=-10",
+    "status": 400,
+    "response_body_first_220_chars": "{\"error\":{\"code\":\"VALIDATION_ERROR\",\"message\":\"Could not save LinkedIn setup. Please check: offset.\",\"details\":[{\"path\":[\"offset\"],\"message\":\"Too small: expected number to be >=0\"}]}}"
+  },
+  {
+    "request": "GET https://api-preprod.campuspe.com/api/jobs/live?country=india&sort=recommended&limit=5&offset=99999999",
+    "status": 400,
+    "response_body_first_220_chars": "{\"error\":{\"code\":\"VALIDATION_ERROR\",\"message\":\"Could not save LinkedIn setup. Please check: offset.\",\"details\":[{\"path\":[\"offset\"],\"message\":\"Too big: expected number to be <=1000\"}]}}"
+  },
+  {
+    "request": "GET https://api-preprod.campuspe.com/api/jobs/live?country=atlantis&sort=recommended&limit=5&offset=0",
+    "status": 400,
+    "response_body_first_220_chars": "{\"error\":{\"code\":\"VALIDATION_ERROR\",\"message\":\"Could not save LinkedIn setup. Please check: country.\",\"details\":[{\"path\":[\"country\"],\"message\":\"Invalid option: expected one of \\\"india\\\"|\\\"all\\\"\"}]}}"
+  },
+  {
+    "request": "GET https://api-preprod.campuspe.com/api/jobs/live?country=india&sort=DROP&limit=5&offset=0",
+    "status": 400,
+    "response_body_first_220_chars": "{\"error\":{\"code\":\"VALIDATION_ERROR\",\"message\":\"Could not save LinkedIn setup. Please check: sort.\",\"details\":[{\"path\":[\"sort\"],\"message\":\"Invalid option: expected one of \\\"recommended\\\"|\\\"newest\\\"|\\\"oldest\\\"|\\\"relevance\\"
+  },
+  {
+    "request": "GET https://api-preprod.campuspe.com/api/jobs/live?country=worldwide&sort=recommended&limit=5&offset=0",
+    "status": 400,
+    "response_body_first_220_chars": "{\"error\":{\"code\":\"VALIDATION_ERROR\",\"message\":\"Could not save LinkedIn setup. Please check: country.\",\"details\":[{\"path\":[\"country\"],\"message\":\"Invalid option: expected one of \\\"india\\\"|\\\"all\\\"\"}]}}"
+  },
+  {
+    "request": "GET https://api-preprod.campuspe.com/api/jobs/live/does-not-exist-123",
+    "status": 404,
+    "response_body_first_220_chars": "{\"error\":{\"code\":\"NOT_FOUND\",\"message\":\"This job is no longer listed.\"}}"
+  },
+  {
+    "request": "GET https://api-preprod.campuspe.com/api/jobs/live/'%20OR%20'1'%3D'1",
+    "status": 404,
+    "response_body_first_220_chars": "{\"error\":{\"code\":\"NOT_FOUND\",\"message\":\"This job is no longer listed.\"}}"
+  },
+  {
+    "request": "GET https://api-preprod.campuspe.com/api/auth/me",
+    "status": 200,
+    "response_body_first_220_chars": "{\"data\":{\"user\":null}}"
+  }
+]

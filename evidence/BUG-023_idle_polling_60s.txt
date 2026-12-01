@@ -1,0 +1,10 @@
+BUG-023 — idle polling measurement (1 Dec 2026, Chromium 159, signed-in synthetic test account, dashboard idle)
+Method: Playwright listener counted every response from api-preprod.campuspe.com for 60 s with no user interaction.
+
+Requests in 60 s idle: 19
+  /platform/runs/active        15   (≈ every 4 s; every response: {"data":{"run":null}})
+  /automation/runs              3
+  /job-connections/naukri/setup 1
+HTTP 429 during the minute: 0
+
+Projection: ≈ 1,140 requests per hour per open idle tab.

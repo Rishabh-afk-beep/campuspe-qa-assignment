@@ -1,0 +1,118 @@
+[
+  {
+    "id": "aria-hidden-focus",
+    "impact": "serious",
+    "help": "ARIA hidden element must not be focusable or contain focusable elements",
+    "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=playwright",
+    "nodes": [
+      {
+        "target": "._page_1arj9_61[aria-hidden=\"true\"]",
+        "html": "<div class=\"_page_1arj9_61\" aria-hidden=\"true\">",
+        "summary": "Fix all of the following:\n  Focusable content should be disabled, be removed from the DOM, or not be hidden with aria-hidden"
+      }
+    ]
+  },
+  {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+    "nodes": [
+      {
+        "target": "._signUp_s7qsr_111",
+        "html": "<button type=\"button\" class=\"_signUp_s7qsr_111\">Sign Up</button>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.85 (foreground color: #ffffff, background color: #007ffc, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "._fileChips_1arj9_334 > span:nth-child(1)",
+        "html": "<span>PDF</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #0098ff, background color: #ecfbff, font size: 8.9pt (11.8733px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "._fileChips_1arj9_334 > span:nth-child(2)",
+        "html": "<span>DOC</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #0098ff, background color: #ecfbff, font size: 8.9pt (11.8733px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "._fileChips_1arj9_334 > span:nth-child(3)",
+        "html": "<span>DOCX</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #0098ff, background color: #ecfbff, font size: 8.9pt (11.8733px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "._copy_1dvtf_48 > ._pill_1q7o2_28 > ._pillText_1q7o2_61",
+        "html": "<span class=\"_pillText_1q7o2_61\">02 • FOR COLLEGES</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.99 (foreground color: #0098ff, background color: #fdfeff, font size: 10.4pt (13.8522px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "._title_1dvtf_55 > ._blue_1q7o2_89:nth-child(2)",
+        "html": "<span class=\"_blue_1q7o2_89\">Students and</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.89 (foreground color: #0098ff, background color: #f8fafc, font size: 35.6pt (47.4932px), font weight: bold). Expected contrast ratio of 3:1"
+      },
+      {
+        "target": "._blue_1q7o2_89:nth-child(4)",
+        "html": "<span class=\"_blue_1q7o2_89\">Recruiters.</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.89 (foreground color: #0098ff, background color: #f8fafc, font size: 35.6pt (47.4932px), font weight: bold). Expected contrast ratio of 3:1"
+      },
+      {
+        "target": "._cta_1dvtf_63",
+        "html": "<a href=\"#colleges\" class=\"_cta_1q7o2_104 _cta_1dvtf_63\" data-noop=\"1\">",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.85 (foreground color: #ffffff, background color: #007ffc, font size: 11.9pt (15.8311px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "._card_1dvtf_68:nth-child(1) > ._cardLeft_1dvtf_94 > ._eyebrow_1dvtf_102 > ._label_1dvtf_121",
+        "html": "<span class=\"_label_1dvtf_121\">VERIFIED PROFILE</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.56 (foreground color: #94a3b8, background color: #ffffff, font size: 8.9pt (11.8733px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "._chipGreen_1dvtf_177",
+        "html": "<span class=\"_chip_1dvtf_148 _chipGreen_1dvtf_177\">",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.59 (foreground color: #53b300, background color: #f5ffe4, font size: 8.9pt (11.8733px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "._chipMatch_1dvtf_184",
+        "html": "<span class=\"_chip_1dvtf_148 _chipMatch_1dvtf_184\">98% Match</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.85 (foreground color: #0098ff, background color: #ecfbff, font size: 7.4pt (9.89442px), font weight: bold). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "._card_1dvtf_68:nth-child(2) > ._cardLeft_1dvtf_94 > ._eyebrow_1dvtf_102 > ._label_1dvtf_121",
+        "html": "<span class=\"_label_1dvtf_121\">DIRECT ENROLL</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.56 (foreground color: #94a3b8, background color: #ffffff, font size: 8.9pt (11.8733px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "._chipNote_1dvtf_212",
+        "html": "<span class=\"_chipNote_1dvtf_212\">Avg. response: &lt;15 min</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.56 (foreground color: #94a3b8, background color: #ffffff, font size: 8.2pt (10.8839px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "._card_1dvtf_68:nth-child(3) > ._cardLeft_1dvtf_94 > ._eyebrow_1dvtf_102 > ._label_1dvtf_121",
+        "html": "<span class=\"_label_1dvtf_121\">CAMPUS RECRUITING</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.56 (foreground color: #94a3b8, background color: #ffffff, font size: 8.9pt (11.8733px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "._card_1dvtf_68:nth-child(4) > ._cardLeft_1dvtf_94 > ._eyebrow_1dvtf_102 > ._label_1dvtf_121",
+        "html": "<span class=\"_label_1dvtf_121\">LIVE HUD</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.56 (foreground color: #94a3b8, background color: #ffffff, font size: 8.9pt (11.8733px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "._chipSolid_1dvtf_240",
+        "html": "<span class=\"_chip_1dvtf_148 _chipSolid_1dvtf_240\">Students · Interviews · Offers</span>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.02 (foreground color: #ffffff, background color: #0098ff, font size: 8.9pt (11.8733px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "._btnPrimary_1tvsm_90",
+        "html": "<a href=\"mailto:contactus@campuspe.com\" class=\"_btn_1tvsm_76 _btnPrimary_1tvsm_90\">",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.02 (foreground color: #ffffff, background color: #0098ff, font size: 10.4pt (13.8522px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "._bannerPrimary_1tvsm_212._bannerBtn_1tvsm_196[href$=\"#colleges\"]",
+        "html": "<a href=\"#colleges\" class=\"_bannerBtn_1tvsm_196 _bannerPrimary_1tvsm_212\">Explore Colleges <span aria-hidden=\"true\">→</span></a>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #0088f7, font size: 10.4pt (13.8522px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+        "target": "._bannerPrimary_1tvsm_212._bannerBtn_1tvsm_196[href$=\"#jobs\"]",
+        "html": "<a href=\"#jobs\" class=\"_bannerBtn_1tvsm_196 _bannerPrimary_1tvsm_212\">Find Opportunities <span aria-hidden=\"true\">→</span></a>",
+        "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.58 (foreground color: #ffffff, background color: #0088f7, font size: 10.4pt (13.8522px), font weight: normal). Expected contrast ratio of 4.5:1"
+      }
+    ]
+  }
+]

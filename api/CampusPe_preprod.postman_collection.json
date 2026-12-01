@@ -1,0 +1,101 @@
+{
+  "info": {
+    "name": "CampusPe preprod — QA assignment",
+    "description": "Read-only API checks mirrored from automation/tests/06-api.spec.ts.\n\nIMPORTANT: the preprod API rejects automated clients (403 \"Automated access to CampusPe is not allowed\"). The authoritative execution of these checks is the Playwright suite, which issues the same requests from inside a real (headed) browser session. This collection is provided for review and for use once CampusPe allow-lists a QA client. No bot-protection bypass was attempted.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "api", "value": "https://api-preprod.campuspe.com/api" },
+    { "key": "firstJobId", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "TC-API-01 GET /auth/me (guest)",
+          "request": { "method": "GET", "url": "{{api}}/auth/me" },
+          "event": [{ "listen": "test", "script": { "exec": [
+            "pm.test('200', () => pm.response.to.have.status(200));",
+            "pm.test('JSON', () => pm.expect(pm.response.headers.get('Content-Type')).to.include('application/json'));",
+            "pm.test('guest user is null', () => pm.expect(pm.response.json()).to.eql({ data: { user: null } }));",
+            "pm.test('BUG-012: Cache-Control no-store', () => pm.expect(pm.response.headers.get('Cache-Control') || '').to.match(/no-store|private/));"
+          ] } }]
+        },
+        {
+          "name": "TC-AUTH-03 POST /auth/login wrong credentials",
+          "request": { "method": "POST", "url": "{{api}}/auth/login", "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\"email\":\"qa.nonexistent.user.9x7@example.com\",\"password\":\"WrongPass@123\"}" } },
+          "event": [{ "listen": "test", "script": { "exec": [
+            "pm.test('401', () => pm.response.to.have.status(401));",
+            "pm.test('generic message (no enumeration)', () => pm.expect(pm.response.json().error.message).to.eql('Email or password is incorrect.'));"
+          ] } }]
+        },
+        {
+          "name": "TC-API-11 POST /auth/login empty body",
+          "request": { "method": "POST", "url": "{{api}}/auth/login", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{}" } },
+          "event": [{ "listen": "test", "script": { "exec": [
+            "pm.test('400/422 not 500', () => pm.expect(pm.response.code).to.be.oneOf([400, 422]));",
+            "pm.test('no stack trace', () => pm.expect(pm.response.text()).to.not.match(/at .*\\.js:\\d+/));"
+          ] } }]
+        }
+      ]
+    },
+    {
+      "name": "Jobs feed",
+      "item": [
+        {
+          "name": "TC-API-02 GET /jobs/live contract",
+          "request": { "method": "GET", "url": "{{api}}/jobs/live?country=india&sort=recommended&limit=20&offset=0" },
+          "event": [{ "listen": "test", "script": { "exec": [
+            "const jobs = pm.response.json().data.jobs;",
+            "pm.test('200', () => pm.response.to.have.status(200));",
+            "pm.test('1..20 jobs', () => { pm.expect(jobs.length).to.be.above(0); pm.expect(jobs.length).to.be.at.most(20); });",
+            "pm.test('required fields', () => jobs.forEach(j => ['id','title','company','source'].forEach(k => pm.expect(j[k]).to.be.a('string'))));",
+            "pm.test('unique ids', () => pm.expect(new Set(jobs.map(j => j.id)).size).to.eql(jobs.length));",
+            "pm.test('< 3 s', () => pm.expect(pm.response.responseTime).to.be.below(3000));",
+            "pm.collectionVariables.set('firstJobId', jobs[0].id);"
+          ] } }]
+        },
+        {
+          "name": "TC-API-09 GET /jobs/live/:id matches feed",
+          "request": { "method": "GET", "url": "{{api}}/jobs/live/{{firstJobId}}" },
+          "event": [{ "listen": "test", "script": { "exec": [
+            "pm.test('200', () => pm.response.to.have.status(200));",
+            "pm.test('same id', () => pm.expect(pm.response.json().data.job.id).to.eql(pm.collectionVariables.get('firstJobId')));"
+          ] } }]
+        },
+        { "name": "TC-API-04 limit=1 → 200", "request": { "method": "GET", "url": "{{api}}/jobs/live?country=india&sort=recommended&limit=1&offset=0" },
+          "event": [{ "listen": "test", "script": { "exec": ["pm.test('200', () => pm.response.to.have.status(200));", "pm.test('≤1 job', () => pm.expect(pm.response.json().data.jobs.length).to.be.at.most(1));"] } }] },
+        { "name": "TC-API-04 limit=60 → 200", "request": { "method": "GET", "url": "{{api}}/jobs/live?country=india&sort=recommended&limit=60&offset=0" },
+          "event": [{ "listen": "test", "script": { "exec": ["pm.test('200', () => pm.response.to.have.status(200));"] } }] },
+        { "name": "TC-API-04 limit=0 → 400", "request": { "method": "GET", "url": "{{api}}/jobs/live?country=india&sort=recommended&limit=0&offset=0" },
+          "event": [{ "listen": "test", "script": { "exec": [
+            "pm.test('400', () => pm.response.to.have.status(400));",
+            "pm.test('VALIDATION_ERROR', () => pm.expect(pm.response.json().error.code).to.eql('VALIDATION_ERROR'));",
+            "pm.test('BUG-002: message relevant (no LinkedIn)', () => pm.expect(pm.response.json().error.message).to.not.match(/LinkedIn/i));"
+          ] } }] },
+        { "name": "TC-API-04 limit=61 → 400", "request": { "method": "GET", "url": "{{api}}/jobs/live?country=india&sort=recommended&limit=61&offset=0" },
+          "event": [{ "listen": "test", "script": { "exec": ["pm.test('400', () => pm.response.to.have.status(400));"] } }] },
+        { "name": "TC-API-05 offset=-1 → 400", "request": { "method": "GET", "url": "{{api}}/jobs/live?country=india&sort=recommended&limit=5&offset=-1" },
+          "event": [{ "listen": "test", "script": { "exec": ["pm.test('400', () => pm.response.to.have.status(400));"] } }] },
+        { "name": "TC-API-05 offset=1001 → 400", "request": { "method": "GET", "url": "{{api}}/jobs/live?country=india&sort=recommended&limit=5&offset=1001" },
+          "event": [{ "listen": "test", "script": { "exec": ["pm.test('400', () => pm.response.to.have.status(400));"] } }] },
+        { "name": "TC-API-06 country=atlantis → 400", "request": { "method": "GET", "url": "{{api}}/jobs/live?country=atlantis&sort=recommended&limit=5&offset=0" },
+          "event": [{ "listen": "test", "script": { "exec": ["pm.test('400', () => pm.response.to.have.status(400));"] } }] },
+        { "name": "TC-API-06 sort=DROP → 400", "request": { "method": "GET", "url": "{{api}}/jobs/live?country=india&sort=DROP&limit=5&offset=0" },
+          "event": [{ "listen": "test", "script": { "exec": ["pm.test('400', () => pm.response.to.have.status(400));"] } }] },
+        { "name": "TC-API-08 unknown job id → 404", "request": { "method": "GET", "url": "{{api}}/jobs/live/does-not-exist-123" },
+          "event": [{ "listen": "test", "script": { "exec": [
+            "pm.test('404', () => pm.response.to.have.status(404));",
+            "pm.test('NOT_FOUND', () => pm.expect(pm.response.json().error.code).to.eql('NOT_FOUND'));"
+          ] } }] },
+        { "name": "TC-API-08 injection-shaped id → 404, no leakage", "request": { "method": "GET", "url": "{{api}}/jobs/live/%27%20OR%20%271%27%3D%271" },
+          "event": [{ "listen": "test", "script": { "exec": [
+            "pm.test('404', () => pm.response.to.have.status(404));",
+            "pm.test('no SQL/stack text', () => pm.expect(pm.response.text()).to.not.match(/SQL|syntax|stack/i));"
+          ] } }] }
+      ]
+    }
+  ]
+}
